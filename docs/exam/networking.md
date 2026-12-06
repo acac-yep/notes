@@ -1,5 +1,7 @@
 # 计算机网络（前五章）零基础通关笔记
 
+[期末复习](./networking-final.md){ .md-button .md-button--primary }
+
 > 依据：本课程 PPT（Chapter1–Chapter5，Kurose/Ross《Computer Networking: A Top-Down Approach》8th ed.，含老师补充的中文内容）+ 教材第 1~5 章 + 课后作业。
 >
 > 目标：**只看这一份文档就能完成期中复习**。每个考点都按「是什么 → 为什么 → 怎么考」组织，并给出计算模板与例题。

@@ -1,5 +1,7 @@
 ﻿# 算法基础速通笔记
 
+[期末复习](./algorithms-final.md){ .md-button .md-button--primary }
+
 > **目标**：只阅读本文件，建立对当前这几份讲义所覆盖内容的完整知识框架，并能够独立完成常见的复杂度分析、递归式求解、排序算法比较、线性时间排序和顺序统计量题目。
 >
 > **整理范围**：课程 Topic 0、Topic 1、Topic 2、Topic 3、Topic 4.1、Topic 4.2，以及《Introduction to Algorithms》第 3 版中第 1--9 章与上述主题直接相关的内容。

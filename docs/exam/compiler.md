@@ -3,6 +3,7 @@
 
 <div class="chapter-shortcuts" markdown>
 
+[期末复习](./compiler-final.md){ .md-button .md-button--primary }
 [学习路线](#chapter-00){ .md-button }
 [词法分析](#chapter-02){ .md-button }
 [语法分析](#chapter-03){ .md-button }

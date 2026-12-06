@@ -46,8 +46,11 @@ nav:
       - exam/index.md
       - CS336 语言模型: exam/cs336.md
       - 算法基础: exam/algorithms.md
+      - 算法基础期末复习: exam/algorithms-final.md
       - 计算机网络: exam/networking.md
+      - 计算机网络期末复习: exam/networking-final.md
       - 编译原理: exam/compiler.md
+      - 编译原理期末复习: exam/compiler-final.md
   - 论文笔记:
       - papers/index.md
       - 推荐系统:
