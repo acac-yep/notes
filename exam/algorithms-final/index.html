@@ -1,0 +1,3331 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="考试速通资料与论文精读笔记">
+      
+      
+        <meta name="author" content="王子涵">
+      
+      
+        <link rel="canonical" href="https://acac-yep.github.io/notes/exam/algorithms-final/">
+      
+      
+        <link rel="prev" href="../algorithms/">
+      
+      
+        <link rel="next" href="../networking/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>算法基础期末复习 - 学习资料库</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="学习资料库" class="md-header__button md-logo" aria-label="学习资料库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            学习资料库
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              算法基础期末复习
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/acac-yep/notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acac-yep/notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  考试速通
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../papers/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  论文笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="学习资料库" class="md-nav__button md-logo" aria-label="学习资料库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg>
+
+    </a>
+    学习资料库
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/acac-yep/notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acac-yep/notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考试速通
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    考试速通
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cs336/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CS336 语言模型
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法基础期末复习
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法基础期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic1-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 1–5 期中基础
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6 算法设计
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6 算法设计">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#topic6-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.1 动态规划
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6.1 动态规划">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一维前缀与“以 i 结尾”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lcs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LCS：两个前缀
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dp-bst" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        区间 DP：矩阵链乘和最优 BST
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw5-dp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW5 迁移：最坏情况 DP 与偏序堆叠
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        带权活动怎么用 DP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.2 贪心
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6.2 贪心">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        活动选择、区间覆盖和背包
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#huffman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Huffman：树、编码和加权路径长度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        拟阵和带截止时间排程
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.3 摊还分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.4 分治
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.5 0–1 背包
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7 图算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7 图算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#topic7-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.1 基本图算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7.1 基本图算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bfs-dfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BFS 是逐层，DFS 是深入再回退
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dag-scc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DAG 与拓扑，以及 SCC
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.2 最小生成树
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.3 单源最短路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.4 全源最短路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.5 最大流
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7.5 最大流">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算一次一定要用反向边的增广
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二分匹配化为流
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 8 字符串匹配
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 8 字符串匹配">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rabin-karp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        朴素算法与 Rabin–Karp 滚动哈希
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#string-automaton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用有限自动机匹配
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kmp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KMP 失配时退到哪里
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic9-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 9.1 NP 完全性和多项式归约
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 9.1 NP 完全性和多项式归约">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#p-and-np" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        会验答案，和会找答案，是两个问题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sat-independent-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3-SAT 怎么变成一张独立集图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#independent-set-clique-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同一张图上的独立集、团和点覆盖
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic9-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 9.2 近似算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 9.2 近似算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#approximation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先给可行解，再给离最优多远的保证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vertex-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        最小顶点覆盖的 2-近似
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        集合覆盖的贪心和调和数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#knapsack-approx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0–1 背包的 2-近似和价值缩放
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#online" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        在线算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="在线算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ski-rental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        租滑雪板，什么时候该买
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lost-cow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        两头找牛，为什么翻倍走最多多花 9 倍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secretary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        秘书问题，应该先看多少个人
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        90 分钟模拟卷
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="90 分钟模拟卷">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 1 动态规划与回溯（18 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 2 贪心（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 3 摊还与分治（12 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 4 图遍历（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 5 生成树和单源最短路（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 6 全源最短路（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 7 最大流与匹配（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 8 字符串匹配和归约（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#new-topics-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        新课件专项练习
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="新课件专项练习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#practice-string" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 1 手算字符串匹配
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 2 把公式变成图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-approx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 3 近似保证和反例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-online" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 4 在线决策
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        考前速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../networking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机网络
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../networking-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机网络期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compiler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编译原理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compiler-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编译原理期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../papers/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    论文笔记
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    论文笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../papers/recsys/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    推荐系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    推荐系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2602.10226-self-evolving-youtube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2602.10226-self-evolving-youtube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2602.12612-self-evolverec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2602.12612-self-evolverec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.26859-agentx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.26859-agentx
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.27243-nova/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.27243-nova
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.28368-evorec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.28368-evorec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2607.29241-recharness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2607.29241-recharness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2608.27287-astar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2608.27287-astar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2609.10922-auto-recsys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2609.10922-auto-recsys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2609.30001-agentx-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2609.30001-agentx-model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic1-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 1–5 期中基础
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6 算法设计
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6 算法设计">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#topic6-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.1 动态规划
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6.1 动态规划">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一维前缀与“以 i 结尾”
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lcs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LCS：两个前缀
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dp-bst" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        区间 DP：矩阵链乘和最优 BST
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hw5-dp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HW5 迁移：最坏情况 DP 与偏序堆叠
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        带权活动怎么用 DP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.2 贪心
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 6.2 贪心">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        活动选择、区间覆盖和背包
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#huffman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Huffman：树、编码和加权路径长度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        拟阵和带截止时间排程
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.3 摊还分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.4 分治
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic6-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 6.5 0–1 背包
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7 图算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7 图算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#topic7-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.1 基本图算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7.1 基本图算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#bfs-dfs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BFS 是逐层，DFS 是深入再回退
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dag-scc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DAG 与拓扑，以及 SCC
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.2 最小生成树
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.3 单源最短路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.4 全源最短路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#topic7-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 7.5 最大流
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 7.5 最大流">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算一次一定要用反向边的增广
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        二分匹配化为流
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 8 字符串匹配
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 8 字符串匹配">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rabin-karp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        朴素算法与 Rabin–Karp 滚动哈希
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#string-automaton" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        用有限自动机匹配
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kmp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KMP 失配时退到哪里
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic9-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 9.1 NP 完全性和多项式归约
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 9.1 NP 完全性和多项式归约">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#p-and-np" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        会验答案，和会找答案，是两个问题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sat-independent-set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3-SAT 怎么变成一张独立集图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#independent-set-clique-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        同一张图上的独立集、团和点覆盖
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic9-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Topic 9.2 近似算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Topic 9.2 近似算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#approximation-ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先给可行解，再给离最优多远的保证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vertex-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        最小顶点覆盖的 2-近似
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set-cover" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        集合覆盖的贪心和调和数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#knapsack-approx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0–1 背包的 2-近似和价值缩放
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#online" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        在线算法
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="在线算法">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ski-rental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        租滑雪板，什么时候该买
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lost-cow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        两头找牛，为什么翻倍走最多多花 9 倍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secretary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        秘书问题，应该先看多少个人
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        90 分钟模拟卷
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="90 分钟模拟卷">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 1 动态规划与回溯（18 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 2 贪心（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 3 摊还与分治（12 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 4 图遍历（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 5 生成树和单源最短路（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 6 全源最短路（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 7 最大流与匹配（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 8 字符串匹配和归约（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#new-topics-practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        新课件专项练习
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="新课件专项练习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#practice-string" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 1 手算字符串匹配
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-reduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 2 把公式变成图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-approx" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 3 近似保证和反例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#practice-online" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        专项 4 在线决策
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        考前速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">算法基础期末复习<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p>按课件的 Topic 顺序读。前半先复习期中工具，再从动态规划、贪心一路做到图算法。新加的几份课件接在图算法后，依次讲字符串匹配、NP 完全性、近似和在线决策。</p>
+<p><a href="#topic1-5">期中基础</a> · <a href="#topic6">Topic 6 算法设计</a> · <a href="#topic7">Topic 7 图算法</a> · <a href="#topic8">Topic 8 字符串匹配</a> · <a href="#topic9-1">Topic 9.1 NP 完全性</a> · <a href="#topic9-2">Topic 9.2 近似算法</a> · <a href="#online">在线算法</a> · <a href="#new-topics-practice">专项练习</a></p>
+<p>拿到一道设计题，先写输入和目标，再想手里有什么信息、每一步能做什么。动态规划要写清状态和依赖，贪心要证明局部选择可以放心做，图算法先检查边的方向和权重条件。卷子如果要交一个具体方案，还得说怎么用前驱或决策表还原。</p>
+<p>做完 Topic 6 的 HW5 变式和 Topic 7 的手算例题，可以先做模拟卷。Topic 8、9 和在线算法各有自测，模拟卷后还有一组新课件专项。文中按给到的讲义复习，考试范围以课程通知为准。</p>
+<h2 id="topic1-5">Topic 1–5 期中基础<a class="headerlink" href="#topic1-5" title="Permanent link">&para;</a></h2>
+<p><span id="1"></span></p>
+<p>把 <code>O(g(n))</code> 当增长上界，<code>Ω</code> 是下界，<code>Θ</code> 同时给上下界。嵌套循环的次数取决于内层范围。例如 <code>j=1..i</code> 的两层计数是 <code>1+…+n = n(n+1)/2</code>，所以 Θ(n²)。图题要说明 <code>V</code> 是点数、<code>E</code> 是边数。容量 W 若由二进制给出，输入写 W 要 <code>Θ(log W)</code> 位，跑 <code>O(W)</code> 有伪多项式含义。</p>
+<p><strong>证明工具。</strong> 循环不变量先写初始化，随后说明一次更新为何保持，最后说明终止如何推出结果。递归与 DP 可按子问题大小归纳。证明优化问题的转移要讲两边。任何可行最优解都落进某个分支，各分支构造出来的解都符合约束。遇到贪心方案最好试最小反例，之后再选交换论证、割性质或“保持领先”。</p>
+<p>期中需要回用的三个工具：</p>
+<ul>
+<li><strong>递归式。</strong> <code>T(n)=aT(n/b)+f(n)</code> 中第 j 层有 <code>a^j</code> 个子问题，总层成本 <code>a^j f(n/b^j)</code>。不规则分割先画树或用代入归纳。快速排序最坏 <code>T(n)=T(n−1)+Θ(n)</code>，得 Θ(n²)，随机化后期望 Θ(n log n)。</li>
+<li><strong>比较排序、选择和线性排序。</strong> 一般比较排序最坏 Ω(n log n)，计数排序利用整数键域 <code>0..k</code>，在 Θ(n+k) 内可稳定排序。快速选择只递归一个分区，随机化期望 Θ(n)。若题要最坏线性，可按五元组取中位数的中位数，让两边各能排除约 3n/10，再用递归式证明。</li>
+<li><strong>树、堆和并查集。</strong> BST 的中序是有序序列。红黑树以 O(log n) 高度支持查找/更新，扩张字段需能由本节点与孩子重算，旋转后先重算降下去的节点。最小堆负责取最优候选，带路径压缩和按秩合并的并查集负责动态连通，Kruskal 会同时用“排序 + 并查集”。Fibonacci 堆势能常用 <code>根数 + 2×标记数</code>，把昂贵级联切割的部分成本记入之前的操作。</li>
+</ul>
+<h2 id="topic6">Topic 6 算法设计<a class="headerlink" href="#topic6" title="Permanent link">&para;</a></h2>
+<h3 id="topic6-1">Topic 6.1 动态规划<a class="headerlink" href="#topic6-1" title="Permanent link">&para;</a></h3>
+<p><span id="2"></span></p>
+<p>状态是给“小问题”起的完整名字。先用一句中文定义，再写边界、转移、求值次序、答案的位置和回溯方法。时间一般按“状态数 × 每格枚举的选择数”计算。只有在后面用不到旧格时才滚动压缩。若需恢复路径，通常保留决策表或另行重算。</p>
+<h4 id="i">一维前缀与“以 i 结尾”<a class="headerlink" href="#i" title="Permanent link">&para;</a></h4>
+<p><strong>钢条切割。</strong> 长度 n 的钢条，长度 i 价格 p[i]。卖掉整条也算一种选择。设 r[j] 为长度 j 的最高收入，r[0]=0。枚举第一段长度 i，<code>r[j]=max(p[i]+r[j−i])</code>，i 从 1 到 j。p[1..4]=[1,5,8,9] 时 r 为 [0,1,5,8,10]，r[4] 的首段取 2，再回溯剩下长度 2，得到 2+2。时间 Θ(n²)、额外空间 Θ(n)。</p>
+<p><strong>非空最大连续子数组。</strong> <code>f[i]=max(A[i],f[i−1]+A[i])</code>，含义是以 i 结尾的最佳非空连续和。起始 <code>f[1]=A[1]</code>，整题取所有 f 的最大值。对 [−3,4,−1,2,−5]，f 为 [−3,4,3,5,0]，答案 5。只保留 ending 和 best，可达 O(n)、O(1)。全负数组的答案是最大元素。</p>
+<p><strong>带差值限制的 LIS。</strong> <code>d[i]</code> 是以 A[i] 结尾的最长合法子序列。初始化为 1，在 <code>j&lt;i</code> 且 <code>1≤A[i]−A[j]≤k</code> 的 j 中选最大的 <code>d[j]+1</code>，记录前驱。A=[2,7,4,6,8]、k=2 时 d=[1,1,2,3,4]。从 8 逆向追 6、4、2，再反转得 [2,4,6,8]。选中元素在原数组无需相邻。答案 <code>max(d[i])</code>，而非固定 d[n]。朴素 O(n²) 时间和 O(n) 空间。</p>
+<h4 id="lcs">LCS：两个前缀<a class="headerlink" href="#lcs" title="Permanent link">&para;</a></h4>
+<p>子序列保持相对顺序，元素可不连续。对 X、Y，<code>c[i,j]</code> 是 X 前 i 个元素与 Y 前 j 个的 LCS 长度。空前缀全为 0。最后一个元素相同，可从左上角加一。不同则从上方、左方的值取最大。按 i、j 正序填。回溯从右下开始，相等字符走左上并记录，字符不同时走数值更大方向，平局任取一条。最后反转记录。</p>
+<p>X=<code>ABC</code>，Y=<code>BAC</code>。</p>
+<table>
+<thead>
+<tr>
+<th>c</th>
+<th style="text-align: right;">空</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>空</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>答案长度 2，可能是 AC 或 BC。时间 Θ(mn)。只要长度时，可滚动压到 O(min(m,n)) 空间。若题目是<strong>最长公共子串</strong>，字符不同的结尾状态清零，答案在全表取最大。若只说“计数不同 LCS 的种类”，普通长度转移的平局相加可能重复计数。</p>
+<h4 id="dp-bst">区间 DP：矩阵链乘和最优 BST<a class="headerlink" href="#dp-bst" title="Permanent link">&para;</a></h4>
+<p><strong>矩阵链乘。</strong> 尺寸 <code>p[i−1]×p[i]</code> 的 Aᵢ 固定顺序相乘，括号决定开销。令 <code>m[i,j]</code> 为乘完 i..j 的最少标量乘法数，m[i,i]=0。若最后一次在 k 处分割，候选是 <code>m[i,k]+m[k+1,j]+p[i−1]*p[k]*p[j]</code>。枚举 k=i..j−1，按链长递增，记录 split。证明只需抓住“最后一次乘法必在某个 k，左右子链都应各自最优”。</p>
+<p>例如 p=[5,10,3,12]。AB 花 150，BC 花 360。分割在 A 后，总成本 <code>360+5*10*12=960</code>。分在 B 后，总成本 <code>150+5*3*12=330</code>。取 (AB)C，时间 Θ(n³)，存表 Θ(n²)。</p>
+<p><strong>最优二叉搜索树（OBST）。</strong> 有序键 k₁..kₙ 的成功搜索概率为 pᵢ，两键之间及首尾失败概率为 q₀..qₙ。题给的是概率或频数，按所给权计算。令 <code>e[i,j]</code> 是子树最小期望搜索代价，根深度取 0、代价按深度加一。空树 <code>e[i,i−1]=q[i−1]</code>，且 <code>w[i,i−1]=q[i−1]</code>。区间重量 w[i,j] 包含所有区间 p 和两端及中间 q。若选 r 作根，左右子树整体深度增一，因此 <code>e[i,j]=min_r(e[i,r−1]+e[r+1,j]+w[i,j])</code>。</p>
+<p>例 p₁=.4、p₂=.2、q₀=.1、q₁=.1、q₂=.2。w[1,1]=.6，e[1,1]=.8。w[2,2]=.5，e[2,2]=.8。根选 k₁ 时 e=.1+.8+1=1.9，根选 k₂ 时 .8+.2+1=2.0，取 k₁。填表顺序按区间长度，记录每格的根再递归还原，朴素 O(n³) 时间和 O(n²) 空间。</p>
+<h4 id="hw5-dp">HW5 迁移：最坏情况 DP 与偏序堆叠<a class="headerlink" href="#hw5-dp" title="Permanent link">&para;</a></h4>
+<p><strong>扔蛋测试。</strong> D[e,m] 表示 e 枚蛋、m 层待测时的最少最坏次数。D[e,0]=0、D[1,m]=m。选第 x 层扔，碎则问题为 [e−1,x−1]，没碎为 [e,m−x]。两种都得兜住，所以 <code>D[e,m]=1+minₓ max(D[e−1,x−1],D[e,m−x])</code>。e=2 时 m 从 0 到 6 的答案是 0,1,2,2,3,3,3。m=6 第一次选 3，碎了剩 2 层单蛋，没碎还可在 3 层两次解决。O(em²) 时间，O(em) 表。可换成“t 次、e 枚蛋能覆盖的最大楼层” <code>F[t,e]=1+F[t−1,e−1]+F[t−1,e]</code>，边界为 t 或 e 为 0 时结果 0。</p>
+<p><strong>积木堆叠。</strong> 每种积木选高度后，把底边按 <code>L≥S</code> 归一化，至多 3 种朝向。若要求上块两边严格更小，按 L 升序，设 d[i] 为以 i 为底的最大高度。取 <code>h[i]+max({0}∪{d[j] | L[j]&lt;L[i], S[j]&lt;S[i]})</code>，合法前驱一定更早。单类 (4,3,2) 的朝向底×高为 <code>(3,2)×4,(4,2)×3,(4,3)×2</code>，可把高 4 的放到高 2 的上面，得到 6。等长长边不能接。题给每种可用任意多块，一种朝向也不能在严格尺寸链上重复。改成每块最多用一次时，须保证不同朝向不会把同一实物重复计入，需按新约束设计算法。</p>
+<h4 id="dp">带权活动怎么用 DP<a class="headerlink" href="#dp" title="Permanent link">&para;</a></h4>
+<p>活动按结束时间升序，p(i) 为与 i 兼容的最后一个更早活动下标，二分可查。 <code>D[i]=max(D[i−1],w[i]+D[p(i)])</code>。第一项跳过 i，第二项选 i，余下只能在 <code>1..p(i)</code>。排序和求前驱 O(n log n)，之后 DP O(n)。若改为等权且求最多个活动，可用下节贪心。</p>
+<h3 id="topic6-2">Topic 6.2 贪心<a class="headerlink" href="#topic6-2" title="Permanent link">&para;</a></h3>
+<p><span id="3"></span></p>
+<h4 id="_2">活动选择、区间覆盖和背包<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
+<p><strong>最多不重叠活动。</strong> 时间段用半开区间 [s,f)。按 f 升序扫描，选与上个已选活动兼容的第一项。设最优解首个活动为 b，而贪心首个为 a，有 f(a)≤f(b)，把 b 换成 a 后，原后续活动仍能接上，数量不变。于是剩余只需递归解决 f(a) 后的活动。对 [1,4)、[3,5)、[0,6)、[5,7)、[8,9)、[5,9) 依次选 [1,4)、[5,7)、[8,9)。按“最早开始”可能先拿到长活动，按“最短时长”也可能挡住前后两个兼容活动。</p>
+<p><strong>用最少区间覆盖 [L,R]。</strong> 若当前已覆盖至 x，只从左端≤x 的区间中，选右端能够伸得最远的一项。若无法推进且 x&lt;R，判不可行。任何可行方案用于越过 x 的区间都可以与所选替换，仍覆盖到原来推进的位置。注意区间端点规则。另一类题“用最少点刺中所有闭区间”按右端排序，遇未覆盖区间就在其右端选点。二者的贪心动作与证明目标不同。</p>
+<p><strong>分数背包。</strong> 物品可分割时按 v/w 降序取。若较低单位价值物品占着空间而较高单位价值未取满，互换等重量可以改善或保持价值。0–1 背包不允许等重量切分。W=50，三件 (10,60),(20,100),(30,120)。按比率的 0–1 贪心得 160，最优为后两件、220。分数背包拿前两件再拿第三件的 2/3，得 240。</p>
+<h4 id="huffman">Huffman：树、编码和加权路径长度<a class="headerlink" href="#huffman" title="Permanent link">&para;</a></h4>
+<p>前缀码要求没有一个码字是另一个码字的前缀。把字符放二叉树叶子，边写 0 或 1。Huffman 每轮合并频率最小的两个节点，权重求和放回小根堆。总编码长度 <code>Σfreq(c)*depth(c)</code>，也等于合并权重之和。</p>
+<p>频率 A=2、B=3、C=7、D=8。合并 2+3=5，5+7=12，8+12=20。可得到 D=0、A=100、B=101、C=11，总长度 37。证明先说明最深的一对兄弟叶可以经交换改放两个最低频字符，代价不会增加。把兄弟合并成一个伪字符，最优子问题展开后只增加两权之和。</p>
+<p>K 进制等码符代价模型中每次合并 K 个最小权。要使叶数满足 <code>(n−1) mod (K−1)=0</code>，必要时补零权虚叶。比如三进制四个字符补一个虚叶，使起初有五片叶，合并两次。平局时可能有多套最优码，给一套合法树即可。</p>
+<h4 id="_3">拟阵和带截止时间排程<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
+<p>拟阵独立集族满足空集独立、遗传性和交换性。交换性说若 A、B 都独立且 |A|&lt;|B|，就能从 B\A 取一个加入 A 仍独立。图拟阵的独立集合是森林。对非负权最大权独立集，按权重从大到小扫描，可加入且保持独立就加。在明确只求最大权基时，要继续加满一个基，负权也可能被选。只验证遗传性不足以套拟阵贪心，0–1 背包可行集合就是反例。</p>
+<p>单位时长任务、截止日 d 和逾期损失/按期收益的课件模型，可把“能按期完成的任务集合”当独立集。对选中任务按截止日排，第 j 个任务要满足 <code>j≤d[j]</code>。等价地，对每个 t，截止日≤t 的任务数不能超过 t。按收益从大到小试加入，录入时可把任务放在不晚于截止日的最迟空位。任务时长不都相等时须重审约束。</p>
+<h3 id="topic6-3">Topic 6.3 摊还分析<a class="headerlink" href="#topic6-3" title="Permanent link">&para;</a></h3>
+<p><span id="4"></span></p>
+<p><span id="_4"></span></p>
+<p>令第 i 步实际成本 cᵢ。聚合法直接界定 <code>Σcᵢ</code>。记账法给便宜操作收额外的信用，必须证明任何前缀都能付清。势能法给数据结构状态 Dᵢ 定义 <code>Φ(Dᵢ)</code>，摊还成本 <code>ĉᵢ=cᵢ+Φ(Dᵢ)−Φ(Dᵢ₋₁)</code>。若最终势能至少是初始势能，则实际成本总和不超过摊还成本总和。这里没有给操作序列分配概率。</p>
+<p><strong>二进制计数器。</strong> 从 0000 开始，增 1 时翻转末尾 t 个 1 为 0，再翻一位 0 为 1（先假设没有溢出）。实际代价 t+1，若 Φ 是 1 的个数，变化 1−t，摊还代价 2。例 0111→1000 翻 4 位，势能从 3 降到 1，摊还 2。聚合法也成立，第 j 位至多翻约 n/2ʲ 次，总和小于 2n。</p>
+<p><strong>动态数组翻倍。</strong> 容量 1 开始，满了才翻倍并复制。插入 n 项总复制 <code>1+2+4+…&lt;2n</code>，加上 n 次写入总 O(n)。若每次只加固定容量，复制成本成长为 Θ(n²)。若需要缩容，避免在同一临界占用点反复扩缩，例如翻倍扩容、四分之一才减半。栈的 MULTIPOP 也可聚合分析：每个压入的元素最多出栈一次。</p>
+<h3 id="topic6-4">Topic 6.4 分治<a class="headerlink" href="#topic6-4" title="Permanent link">&para;</a></h3>
+<p><span id="_5"></span></p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>分割和合并</th>
+<th>递归式及结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大整数乘法 Karatsuba</td>
+<td>两数各拆成高、低半；高乘高、低乘低、两和相乘，减去前两个积得到交叉项</td>
+<td><code>T(n)=3T(n/2)+Θ(n)</code>，Θ(n^log₂3)</td>
+</tr>
+<tr>
+<td>Strassen 矩阵乘法</td>
+<td>分四块，用 7 个递归块积，矩阵加减和拼接花 Θ(n²)</td>
+<td><code>7T(n/2)+Θ(n²)</code>，Θ(n^log₂7)</td>
+</tr>
+<tr>
+<td>缺格棋盘</td>
+<td><code>2^k×2^k</code> 缺一格，四分，在中心放一块 L 三格板，给另外三象限各制造一个缺格</td>
+<td><code>4T(n/2)+Θ(1)</code>，Θ(n²)，n 是边长</td>
+</tr>
+<tr>
+<td>FFT 多项式乘法</td>
+<td>按偶、奇次系数分开，成对合并取值；逐点乘，再做逆变换</td>
+<td><code>2T(n/2)+Θ(n)</code>，Θ(n log n)</td>
+</tr>
+</tbody>
+</table>
+<p>例 12×34。基数 10，拆成 1、2 与 3、4，三次积为 3、8、21，交叉系数 <code>21−3−8=10</code>，答案 <code>3*100+10*10+8=408</code>。一般高低拆为 <code>x=aB+b,y=cB+d</code>，保持进位由最终求和承担。</p>
+<p>缺格棋盘的递归不变量是“当前正方形恰有一格不能使用”，边长 2 时直接以一个 L 覆盖另外三格。FFT 的关键是 <code>P(x)=P_even(x²)+xP_odd(x²)</code>，n 次单位根的后一半是前一半的相反数，同一对的平方相同，所以一次子问题就能供两处合并。乘两个多项式前补零，取 n 为大于乘积次数的 2 的幂，避免点值无法唯一恢复系数。例如 <code>(1+2x)(3+x)=3+7x+2x²</code> 至少需要 3 个互异点，FFT 常取 4 点。</p>
+<h3 id="topic6-5">Topic 6.5 0–1 背包<a class="headerlink" href="#topic6-5" title="Permanent link">&para;</a></h3>
+<p><span id="01"></span></p>
+<p>容量 W，物品 i 重 wᵢ、值 vᵢ。0–1 背包的 <code>F[i,c]</code> 表示只用前 i 件且总重量至多 c 的最大价值。F[0,c]=0，若 c≥wᵢ 则 <code>F[i,c]=max(F[i−1,c],F[i−1,c−wᵢ]+vᵢ)</code>，否则直接从上一行继承。一维滚动时 c 从 W 降到 wᵢ，右边的小容量仍是上一轮。完全背包可重复用当前物品，容量改成升序。恰好装满的题需把其他不可达容量设为 −∞，初态只有 F[0]=0。</p>
+<p>例 W=5，(重量,价值) 为 (2,4)、(3,5)、(4,7)。</p>
+<table>
+<thead>
+<tr>
+<th>允许物品</th>
+<th style="text-align: right;">c=0</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+<th style="text-align: right;">4</th>
+<th style="text-align: right;">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>1,2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>1,2,3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">9</td>
+</tr>
+</tbody>
+</table>
+<p>回溯时比较当前格跟上一行同容量是否能保持该值。能保持时可跳过，否则取 i，再减 wᵢ。答案取 1 和 2，价值 9。时间 O(nW)，常规表 O(nW)，只求值时 O(W)。</p>
+<h2 id="topic7">Topic 7 图算法<a class="headerlink" href="#topic7" title="Permanent link">&para;</a></h2>
+<h3 id="topic7-1">Topic 7.1 基本图算法<a class="headerlink" href="#topic7-1" title="Permanent link">&para;</a></h3>
+<p><span id="5-bfsdfs"></span></p>
+<p>图的点表示对象，边表示关系。道路若只能单向走，就用有向边。邻接表大小 O(V+E)，遍历某点的边用该点的度数时间。邻接矩阵大小 Θ(V²)，判断任意两点是否相邻为 O(1)。题目如果允许重边、自环或不连通，要在伪代码和复杂度中处理。</p>
+<h4 id="bfs-dfs">BFS 是逐层，DFS 是深入再回退<a class="headerlink" href="#bfs-dfs" title="Permanent link">&para;</a></h4>
+<p>BFS 用队列。源 s 距离设 0，未发现点为 ∞。每次取队首 u，第一次见到邻居 v 时，设 <code>d[v]=d[u]+1</code>、<code>pred[v]=u</code> 并立刻标已发现再入队。无权图的队列按层非降序，第一次到达已经是最少边数。邻接表下 O(V+E)。</p>
+<p>例有向边 <code>A→B,A→C,B→D,C→D,D→E</code>。从 A 出发，邻居按字母顺序，层为 {A}、{B,C}、{D}、{E}。D 前驱是 B，E 的一条最短路径为 A→B→D→E，长 3。若 C 先出队，D 的前驱可改为 C，距离不变。</p>
+<p>DFS 递归或显式栈走到无法深入才回退。进入顶点时记发现时间 d，退出记完成时间 f，外层遍历所有顶点补齐森林。对有向图，指向当前递归栈祖先的边是后向边，存在后向边意味着有环。树边对应实际递归，访问区间包含关系可进一步区分前向边和交叉边。无向图遇父边时应跳过对应的树边回向；若有平行边，按边 ID 区分。</p>
+<h4 id="dag-scc">DAG 与拓扑，以及 SCC<a class="headerlink" href="#dag-scc" title="Permanent link">&para;</a></h4>
+<p>拓扑序让每条有向边 u→v 都满足 u 在 v 之前，仅 DAG 有拓扑序。DFS 按完成时间倒序排，或用 Kahn 算法反复取入度为 0 的点并删其出边。若 Kahn 最后输出少于 V 个点，存在环。上例两个合法次序分别是 A,B,C,D,E 与 A,C,B,D,E。</p>
+<p>强连通分量 SCC 是互相可达的一组极大顶点。Kosaraju 对 G 做一次 DFS，记录完成时间，再把所有边反向得到 Gᵀ，按<strong>第一次 DFS 的完成时间递减</strong>在 Gᵀ 做 DFS，每棵树给一个 SCC。分量缩成点得到 DAG，因为分量间若形成有向环，环上的分量本可互相到达。</p>
+<p>例图 <code>A↔B, B→C, C↔D, D→E</code>。从 A 按字母访问，完成次序可为 E、D、C、B、A。第二遍按 A、B、C、D、E 取根，在反图第一棵树收 A、B，第二棵收 C、D，最后收 E。两遍合计 O(V+E)。出题问“能否从一个点访问全图”，可把 SCC 缩点，检查凝聚图是否有唯一入度为零的分量，取其任意顶点。DAG 的每个点向前都可追到一个源分量。</p>
+<h3 id="topic7-2">Topic 7.2 最小生成树<a class="headerlink" href="#topic7-2" title="Permanent link">&para;</a></h3>
+<p><span id="6"></span></p>
+<p><span id="_6"></span></p>
+<p>MST 通常针对连通、无向、带权图，树有 |V|−1 条边。割把点分两边。若一条横跨割的边是最轻的，且该割不切断已选的安全边，这条边可以加入并保持可扩展到某棵 MST。证明用交换。取一棵包含旧边的 MST，加入新边产生环，沿环找另一条跨割的旧树边替换，代价不增且保留已选边。</p>
+<ul>
+<li>Kruskal 将边按权重排序，从轻到重看，只有端点的并查集根不同才加入。时间 O(E log E)，并查集操作为近线性。</li>
+<li>Prim 从一个点出发，始终选跨当前树与外部的最小权边。邻接表加二叉最小堆 O((V+E) log V)。对未加入点维护的是连入当前树的最轻<strong>一条边</strong>，Dijkstra 维护的是从源出发的路径累计距离。</li>
+<li>边权相同可能有多棵 MST。图不连通时，运行 Kruskal 得最小生成森林。负边不妨碍 MST。路径最短的要求和连接全体的最小边权和是两个目标。</li>
+</ul>
+<p>例边 A–B=1、B–C=2、C–D=3、A–D=4、A–C=5。Kruskal 选 1、2、3，总权 6。Prim 从 A 也依次选 AB、BC、CD。可是 A 到 D 的最短路是直达边 4，沿生成树要 6。</p>
+<h3 id="topic7-3">Topic 7.3 单源最短路径<a class="headerlink" href="#topic7-3" title="Permanent link">&para;</a></h3>
+<p><span id="_7"></span></p>
+<p>给每个点维护 <code>d[v]</code>（当前已知上界）和前驱。松弛有向边 u→v 的规则是，若 d[u] 有限且 <code>d[u]+w(u,v)&lt;d[v]</code>，更新 d[v] 和前驱。</p>
+<table>
+<thead>
+<tr>
+<th>图的条件</th>
+<th>方法</th>
+<th>复杂度与得分点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每边代价相同且为正，或求最少边数</td>
+<td>BFS</td>
+<td>O(V+E)，逐层</td>
+</tr>
+<tr>
+<td>有向无环图，允许负边</td>
+<td>拓扑顺序逐点松弛</td>
+<td>O(V+E)</td>
+</tr>
+<tr>
+<td>一般图，所有边非负</td>
+<td>Dijkstra</td>
+<td>二叉堆 O((V+E) log V)，每轮固定最小暂定点</td>
+</tr>
+<tr>
+<td>一般图，可能有负边</td>
+<td>Bellman–Ford</td>
+<td>O(VE)，第 V 轮仍可从源到达地松弛说明存在可达负环</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dijkstra 证明骨架。</strong> 假设新固定的 u 还有更短路径，沿这条路径找从已固定集合到集合外的第一条边。前一轮固定前驱时已松弛后继。由于后半路径的边权非负，这个后继的暂定值至多为所谓更短的 u 路径长度，比选中的 d[u] 还小，矛盾。负边反例 <code>S→A=2,S→B=5,B→A=−6</code>，会先固定 A 为 2，实际经 B 为 −1。</p>
+<p><strong>Bellman–Ford 轮次。</strong> 对同步表，距离第 k 行表示最多 k 条边的最短路。初始化 d[S]=0，其他 ∞。实际伪代码扫描一轮边时常原地更新，这可能在一轮传播多条边，最多 V−1 轮仍足够。例上图同步第 0 行 (0,∞,∞)，第 1 行 (0,2,5)，第 2 行 (0,−1,5)。无可达负环时，总能选至多 V−1 条边的最短简单路。要标出受负环影响的点，可再从仍可改善的可达点沿出边传播，给这些点标 −∞。</p>
+<h3 id="topic7-4">Topic 7.4 全源最短路径<a class="headerlink" href="#topic7-4" title="Permanent link">&para;</a></h3>
+<p><span id="min-plusfloydwarshalljohnson"></span></p>
+<p><strong>按边数做 DP。</strong> Lₘ[i,j] 表示至多 m 条边时的最短距离。令权矩阵 W 对角可走 0，缺边 ∞，则 <code>Lₘ[i,j]=min_k(Lₘ₋₁[i,k]+W[k,j])</code>。把矩阵乘法的乘改成加、求和改成 min，即 min-plus。重复扩展到至多 V−1 条边是 O(V⁴)，用 min-plus 重复平方倍增边数可到 O(V³ log V)。这些界假设用朴素 O(V³) 矩阵操作，且无负环时求有限的最短路。</p>
+<p><strong>按允许的中间点做 Floyd–Warshall。</strong> 初态是 0 对角、直边最小权、其余 ∞。外层枚举新允许的中间点 k。路径要么不经 k，要么在 k 分成两段，转移 <code>d[i,j]=min(d[i,j],d[i,k]+d[k,j])</code>。O(V³) 时间，原地 O(V²) 空间。k 必须在最外层。若最终某对角值变负，表示存在负环。若 i 能到该负环且负环能到 j，i 到 j 没有有限最短距离。</p>
+<p>例有向边 A→B=3，A→C=7，B→C=−2，C→A=4。允许 A 后 C→B 从 ∞ 变为 7。允许 B 后 A→C 从 7 变为 1。允许 C 后 B→A 从 ∞ 变为 2。其余有限最短值保持。</p>
+<table>
+<thead>
+<tr>
+<th>最终</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−2</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p>记录 next[i,j] 时，初态直边的下一跳是 j，若严格通过 k 改善 i→j，则 next[i,j]=next[i,k]。可达性闭包用同样的三重循环，把 min 改 OR、把加改 AND。</p>
+<p><strong>Johnson 适合稀疏图。</strong> 加一个超级源 s₀ 到所有点的 0 边，Bellman–Ford 求势 h(v)=d(s₀,v)。若有负环则停止。重标权 <code>w'(u,v)=w(u,v)+h(u)−h(v)≥0</code>，不等式来自最短路三角性质。一条 i→j 路上的势差逐项抵消，只剩 h(i)−h(j)，故最优路径不改。各源分别运行 Dijkstra，最后 <code>d(i,j)=d'(i,j)−h(i)+h(j)</code>。例上图 h(A)=0、h(B)=0、h(C)=−2，重标后 B→C 权为 0，A→C 最短重标代价 3，还原为 1。复杂度可写 Bellman–Ford 加 V 次所用 Dijkstra 的复杂度，并计输出矩阵空间。</p>
+<h3 id="topic7-5">Topic 7.5 最大流<a class="headerlink" href="#topic7-5" title="Permanent link">&para;</a></h3>
+<p><span id="7"></span></p>
+<p>流网络有源 s、汇 t、有向边容量 c。流必须满足 <code>0≤f(u,v)≤c(u,v)</code> 和每个非 s/t 顶点流入等于流出。流值是源的净流出量。残量图表示在已有流上还能做什么。原方向剩余 <code>c−f</code>，反方向可以退回已有流 f。若原图本身有反向边，实际边和残量退回要区分，或按课件拆边处理。</p>
+<h4 id="_8">手算一次一定要用反向边的增广<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h4>
+<p>原网络各边容量为 1。边 <code>s→a,s→b,a→b,a→t,b→t</code>。</p>
+<ol>
+<li>先取路径 s→a→b→t，瓶颈 1，流值 1。</li>
+<li>此时原边 a→b 上已有 1 的流，所以残量图有 b→a，容量 1。可取 s→b→a→t，瓶颈仍为 1。</li>
+<li>反向经过 b→a 后，原来的 a→b 流量从 1 取消为 0。最终两条流是 s→a→t、s→b→t，各 1。</li>
+<li>残量从 s 已无可达新点，割 {s} | {a,b,t} 容量 2。可行流值 2 达到割上界，因此是最大流。</li>
+</ol>
+<p>考试遇到增广法，先写当前流，再画正、反残量。选一条从 s 到 t 的正残量路径，取最小残量 δ，正向加 δ、反向抵消 δ。停止后从 s 在残量图搜索可达集 S，(S,V−S) 给出最小割。解释上界时，用 <code>流值=从 S 流出−流入 S</code>，它不超过原图的 S→V−S 总容量。</p>
+<p>整数容量下，普通 Ford–Fulkerson 每次至少增 1，若每次找路径 O(E)（忽略与 s/t 无关的孤立点），总时间常写 O(E·|f*|)。一般有理数可缩放到整数，任意实数容量时任意选路径可能不终止。Edmonds–Karp 每轮 BFS 找边数最短的增广路，时间 O(VE²)。</p>
+<h4 id="_9">二分匹配化为流<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h4>
+<p>左集合 L、右集合 R，每点最多匹配一次。s 连所有左点（容量 1），每条可匹配边从左到右（容量 1），所有右点连 t（容量 1）。整数流里，左→右流量 1 的边就是选中的匹配。若 <code>L₁</code> 可连 R₁、R₂，<code>L₂</code> 只连 R₁，第一轮若挑 L₁–R₁，第二轮可走 s→L₂→R₁→L₁→R₂→t。结果为 L₂–R₁ 和 L₁–R₂。反向边对应“取消一条旧匹配后重新安排”，是考试常让你画的一步。</p>
+<h2 id="topic8">Topic 8 字符串匹配<a class="headerlink" href="#topic8" title="Permanent link">&para;</a></h2>
+<p><span id="8"></span></p>
+<p>给你文本 T 和要找的模式 P，问 P 从 T 的哪些位置出现。比如在 <code>ABABA</code> 里找 <code>ABA</code>，答案是 0 和 2，两次出现可以重叠。这章沿用下标从 0 开始，课件中从 1 开始的下标换算时要加 1。下面默认模式非空，长度 m 不大于文本长度 n。</p>
+<h3 id="rabin-karp">朴素算法与 Rabin–Karp 滚动哈希<a class="headerlink" href="#rabin-karp" title="Permanent link">&para;</a></h3>
+<p>朴素算法试每个起点，再逐字符比一遍。一共有 <code>n−m+1</code> 个起点，一个起点最多比 m 次，最坏时间 <code>O((n−m+1)m)</code>。</p>
+<p><strong>Rabin–Karp</strong> 先把每个长 m 的窗口算成一个模 q 的数。模数不一样的窗口肯定不匹配。模数相同也可能碰巧，所以还要再比字符。能省时间是因为窗口每次只丢掉最左一个字符、再添进最右一个。把字符编码成 0 至 d−1，令 <code>h=d^(m−1) mod q</code>，滚动更新是：</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>新窗口哈希 = [d × (旧哈希 − 移出的字符编码 × h) + 进来的字符编码] mod q
+</code></pre></div>
+<p>拿数字串 <code>12362</code> 找 <code>23</code>。取 d=10、q=13，模式哈希是 <code>23 mod 13=10</code>。第一个窗口 12 的哈希是 12。往右移一位先去掉 1 的十位贡献，再乘 10，最后添 3，算 <code>[10×(12−1×10)+3] mod 13=10</code>。这次逐字符验证，确实是 <code>23</code>。后面的 <code>36</code> 和 <code>62</code> 除以 13 也都余 10，逐字符检查才能排掉。实现时取模后取 0 到 q−1 之间的余数。</p>
+<p>初始化 O(m)，之后每次移动 O(1)。若共有 h 次哈希相同，每次都可能再验 m 个字符，总时间 <code>O(n+m+hm)</code>。碰撞或实际出现次数多时仍可能到 O(nm)，要找全部出现时也一样。</p>
+<h3 id="string-automaton">用有限自动机匹配<a class="headerlink" href="#string-automaton" title="Permanent link">&para;</a></h3>
+<p>已经读完文本的前几位，状态 q 是“读过的文本末尾，跟模式开头对上的最长长度”。下一步读 a，就把 a 接在模式已匹配的前 q 个字符后面，找结果的后缀中还有多长是模式的前缀。这个长度是 <code>δ(q,a)</code>。状态 m 表示刚好找到一次完整匹配，下一位还可以继续查表找重叠出现。</p>
+<p>模式 <code>ABA</code> 的转移表如下。比如 q=3 时再读 B，当前可以拿来判断的串是 <code>ABAB</code>，它最长的可用后缀是 <code>AB</code>，所以转到 2。</p>
+<table>
+<thead>
+<tr>
+<th>当前状态 q</th>
+<th style="text-align: right;">读 A</th>
+<th style="text-align: right;">读 B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>文本 <code>ABABA</code> 从 0 出发，状态是 1、2、3、2、3，两次到 3。若在下标 i 到 m，匹配起点为 <code>i−m+1</code>。表建好后扫文本是 O(n)。直接按定义尝试所有后缀并逐字符比较，预处理可达 <code>O(m³|Σ|)</code>。利用前缀信息可改到 <code>O(m|Σ|)</code>。手算题先写“最长前缀也是后缀”的理由，再填格。</p>
+<h3 id="kmp">KMP 失配时退到哪里<a class="headerlink" href="#kmp" title="Permanent link">&para;</a></h3>
+<p><span id="_10"></span></p>
+<p>KMP 也保留已匹配的长度，但只存每个模式前缀的<strong>前缀函数</strong>，不用给每个状态和字母都备一格。<code>π[i]</code> 是 <code>P[0..i]</code> 里面，既是前缀又是后缀、且比整段短的最长长度。举例 <code>ABABA</code> 的最长这种重合是 <code>ABA</code>，长度 3。</p>
+<p>模式 <code>ABABAC</code> 的 π 为 <code>[0,0,1,2,3,0]</code>。读文本 <code>ABABABAC</code>，先对上了 <code>ABABA</code>，下一位文本是 B，模式要 C。已经对上的尾巴 <code>ABA</code> 同时也是模式开头的 <code>ABA</code>，所以匹配长度 j 从 5 退到 3，<strong>还是用刚才那个 B 继续试</strong>，对上模式下标 3，接着 A、C 也对上。完整出现的起点是 2。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Prefix(P):
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    pi[0] = 0
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    j = 0
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    for i = 1 .. len(P)-1:
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>        while j &gt; 0 and P[i] != P[j]:
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>            j = pi[j-1]
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>        if P[i] == P[j]:
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>            j = j + 1
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>        pi[i] = j
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>Match(T, P, pi):
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>    j = 0
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>    for i = 0 .. len(T)-1:
+<a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>        while j &gt; 0 and T[i] != P[j]:
+<a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>            j = pi[j-1]
+<a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>        if T[i] == P[j]:
+<a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>            j = j + 1
+<a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>        if j == len(P):
+<a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>            report i - len(P) + 1
+<a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>            j = pi[j-1]
+</code></pre></div>
+<p>构造 π 和扫描文本是同一种回退，前者拿模式自己作比较。i 始终往前。j 每次最多加 1，回退每次都至少减 1，因此把整次扫描合在一起数，回退也只有 O(n) 次。预处理 O(m)、匹配 O(n)、额外空间 O(m)。</p>
+<details class="note">
+<summary>总纲还列了 Shift-Or、BM、BMH 和 Quick Search</summary>
+<p>Shift-And 是 Shift-Or 的一种对偶记法。字符掩码 M[c] 的第 i 位表示 P[i]=c。初始 D=0，扫到 c 时更新 <code>D=((D&lt;&lt;1)|1)&amp;M[c]</code>，最高模式位变成 1 就找到一次。</p>
+<p>BM 从窗口右侧比较，失配后由坏字符、好后缀计算安全右移量，可取较大的那个。BMH 看窗口<strong>末位</strong>字符查移动表，表只用该字符在模式末位之前的最后位置，缺失时移 m。Quick Search 看窗口<strong>紧接着的下一位</strong>，若它在模式的最右下标是 i，移 m−i，否则移 m+1。做题按照给定的表和下标来。</p>
+</details>
+<details class="example">
+<summary>Topic 8 自测</summary>
+<p>对 P=<code>ABABA</code> 写 π。在文本 <code>ABABABA</code> 中报告所有起点。第一次完整匹配之后 j 该置为多少？</p>
+<p>答。π=<code>[0,0,1,2,3]</code>，起点为 0、2。第一次匹配完 j 从 5 置为 3，保留重叠的 <code>ABA</code>。</p>
+</details>
+<h2 id="topic9-1">Topic 9.1 NP 完全性和多项式归约<a class="headerlink" href="#topic9-1" title="Permanent link">&para;</a></h2>
+<p><span id="pnp"></span></p>
+<h3 id="p-and-np">会验答案，和会找答案，是两个问题<a class="headerlink" href="#p-and-np" title="Permanent link">&para;</a></h3>
+<p>先看独立集。给一张图，选的一组点之间都没有边，这一组就是独立集。问“最多能选几个”是<strong>优化问题</strong>，问“能不能选到至少 k 个”是<strong>判定问题</strong>。给你一组已经选好的点，你很快就能数够不够 k，再看任意两个之间有没有边。这组点就是“答案为是”的<strong>证书</strong>。让你从所有点里自己找一组，任务就不同了。</p>
+<ul>
+<li><strong>P</strong> 是能在多项式时间求解的判定问题。</li>
+<li><strong>NP</strong> 是对“是”实例存在多项式长度证书，且能在多项式时间验过的判定问题。P 包含于 NP。NP 的英文是 nondeterministic polynomial time。</li>
+<li><strong>NP-hard</strong> 的意思是任何 NP 问题都能多项式归约到它。证明时从一个已知 NP-hard 问题出发就够了，理由是归约能串起来。一个判定问题既 NP-hard 又属于 NP，就是 <strong>NP-complete</strong>。</li>
+</ul>
+<p>做归约 <code>A ≤ₚ B</code>，把 A 的输入 x 在多项式时间变成 B 的输入 f(x)，并证明 <code>x 是 A 的是实例 ⇔ f(x) 是 B 的是实例</code>。方向拿不准时，假设别人给你 B 的求解器，你本来要解 A，于是先变换，再把变好的输入喂给 B。</p>
+<h3 id="sat-independent-set">3-SAT 怎么变成一张独立集图<a class="headerlink" href="#sat-independent-set" title="Permanent link">&para;</a></h3>
+<p>3-SAT 给若干子句，每个是三个文字的“或”，子句之间用“且”连接。文字是变量或它的否定。问能不能给变量赋值，让每个子句至少有一个真文字。</p>
+<p>假设有 k 个子句。每个子句的三个文字各画一个顶点，并把这三个点互相连起来。同一个变量出现好几次，也按出现的位置分别画点。再把互相矛盾的两个顶点连起来，比如一处是 x、另一处是 ¬x。构造出 <code>3k</code> 个点，最多 <code>O(k²)</code> 条边，问图中有没有大小至少 k 的独立集。</p>
+<p><strong>从公式到图。</strong> 如果有满足赋值，每个子句挑一个真的文字。每个子句只挑一个，三角形内部没有选中两个端点。相反的文字不可能都为真，矛盾边也没有两端都选，所以拿到 k 个独立的点。</p>
+<p><strong>从图到公式。</strong> 每个三角形最多选一个，能选到 k 个就说明每个子句都选了一个。独立性保证选出的文字里没有同时出现 x 和 ¬x，可以一致地把它们都设真。没被约束的变量随便赋值。每个子句都有了一个真文字，原式就可满足。</p>
+<p>试 <code>(x∨¬y∨z) ∧ (w∨y∨¬z)</code>，两组分别画自家三角形，跨组把 ¬y 连 y、z 连 ¬z。选 x 和 ¬z，两点之间无边，对应 <code>x=true,z=false</code>，两个子句都真。独立集判定属于 NP，配上已知 3-SAT 是 NP-complete，这样就能证明独立集判定也是 NP-complete。</p>
+<h3 id="independent-set-clique-cover">同一张图上的独立集、团和点覆盖<a class="headerlink" href="#independent-set-clique-cover" title="Permanent link">&para;</a></h3>
+<p>团要求选中的点两两有边，补图把原图有边和没边的情况换过来。所以原图有大小至少 k 的团，当且仅当补图有大小至少 k 的独立集。点覆盖则要求每条边至少一个端点在选点集里。若 S 是独立集，V 去掉 S 后一定是点覆盖，否则会有一条边两个端点都在 S 里。反过来也成立，因此独立集的阈值 k 对应点覆盖的阈值 <code>|V|−k</code>。</p>
+<details class="example">
+<summary>Topic 9.1 自测</summary>
+<p>已知新判定问题 X 在 NP 里。你证明了 X 能归约到 3-SAT。能否据此说 X 是 NP-complete？独立集题的图上有 12 个点，问“至少 8 个互不相邻的点”，换成点覆盖应该怎么问？</p>
+<p>答。归约方向还不足以证明 X 难，需要从已知 NP-hard 的问题归约到 X。独立集问题等价于问该图是否有至多 4 个点组成的点覆盖。</p>
+</details>
+<h2 id="topic9-2">Topic 9.2 近似算法<a class="headerlink" href="#topic9-2" title="Permanent link">&para;</a></h2>
+<h3 id="approximation-ratio">先给可行解，再给离最优多远的保证<a class="headerlink" href="#approximation-ratio" title="Permanent link">&para;</a></h3>
+<p>有些优化题很难精确求解，但可以在多项式时间内交一个可行方案，并证明它的质量。设 OPT 是最优值，ALG 是你的结果。按课件里用 ρ≥1 的约定，最小化题证明 <code>ALG≤ρ×OPT</code>，最大化题证明 <code>ALG≥OPT/ρ</code>。比例是对所有输入的保证。算了几个样例刚好最优，还需要证明一般情况。</p>
+<p><strong>APX</strong> 要求存在某个常数倍近似算法。<strong>PTAS</strong> 允许指定任意固定 ε&gt;0，得到 <code>(1+ε)</code> 近似，并且对输入规模是多项式时间。<strong>FPTAS</strong> 更进一步，时间对输入长度、<code>1/ε</code> 都是多项式。比如 <code>n^(1/ε)</code> 对固定 ε 是多项式，但把 <code>1/ε</code> 也当成变化的量时，指数会变。</p>
+<h3 id="vertex-cover">最小顶点覆盖的 2-近似<a class="headerlink" href="#vertex-cover" title="Permanent link">&para;</a></h3>
+<p>任意挑一条还没被覆盖的边，把两个端点都选上，再删去所有接在这两个端点上的边。一直做到没有剩下的边为止。这就得到了一个点覆盖。刚才挑过的边两两没有共同端点，组成一组匹配。假设挑了 t 条，任何点覆盖至少要为每条选一个端点，共至少 t 个。我们的算法出了 2t 个点，所以 <code>ALG=2t≤2OPT</code>。</p>
+<p>比如路径 1–2–3–4。先挑边 1–2，删掉 1–2、2–3，再挑 3–4，会选全四个点。其实选 {2,3} 就够了。这个例子正好 2 倍，也说明为什么题里说的是“任取一条剩边仍有保证”。</p>
+<h3 id="set-cover">集合覆盖的贪心和调和数<a class="headerlink" href="#set-cover" title="Permanent link">&para;</a></h3>
+<p>给一些子集，要用最少的子集把全集盖住。贪心每轮挑<strong>新增覆盖</strong>最多的那个。比如全集是 1 到 6，<code>A={1,2,3,4}</code>、<code>B={1,2,5}</code>、<code>C={3,4,6}</code>。先挑 A 新增四个，剩下 5、6 各得找 B、C，一个也省不了。选 B 和 C 两个已经能盖住全部，可见这条贪心不保证最优。</p>
+<p><strong>怎么证它最多差一个调和数。</strong> 选中一个集合花 1，把这 1 平均分给这一轮新盖到的元素。所有元素的账单总和，正好是我们挑的集合数。拿最优解里任意一个集合 S 来看。若 S 里还有 r 个未覆盖元素，这轮直接选 S 至少能新增 r 个，所以贪心这一轮选的集合也至少新增 r 个。轮到 S 内的某个元素付钱时，它最多付 <code>1/r</code>。按这些元素被盖住的顺序加起来，S 分到的账单最多是 <code>H_|S|=1+1/2+…+1/|S|</code>。</p>
+<p>最优解的集合加起来盖住所有元素，于是把每个最优集合的账单相加，至少数到了每个元素一次。若最大子集大小为 d，就有 <code>ALG≤H_d×OPT</code>。还可以用 <code>H_d≤1+ln d≤1+ln |U|</code> 给个好记的上界。题目如果改成各集合成本不一样，应按“每单位成本新增多少”比较，证明也需要计入成本。</p>
+<h3 id="knapsack-approx">0–1 背包的 2-近似和价值缩放<a class="headerlink" href="#knapsack-approx" title="Permanent link">&para;</a></h3>
+<p>Topic 6.5 的 O(nW) DP 能给精确解。这里想避免运行时间直接跟大容量 W 成正比。先扔掉单件就超重的物品，假设剩下的重量为正、价值非负。</p>
+<p>按价值/重量降序排，拿到第一件装不下的物品 i 为止。算两份方案的价值，一个是已装的前缀 A，一个是只装物品 i，挑比较大的。若全部能装下，直接返回全部。证明时想象物品可以掰开，分数背包会拿完 A，再掰一部分 i，这样的最优价值上界至多是 <code>v(A)+v(i)</code>。0–1 最优解也不可能超过它。两项里较大的至少是和的一半，于是 <code>ALG≥OPT/2</code>。</p>
+<p>例容量 10，物品 (重量,价值) 是 (2,5)、(9,18)、(8,15)。按价值密度先拿第一件，第二件开始放不下。两个候选价值 5 与 18，选第二件单独装。分数上界是 <code>5+(8/9)×18=21</code>。这里 0–1 最优其实是第一、第三件合装，价值 20。题目要求写 2 倍保证时，写的是分数上界这条推理。</p>
+<details class="note">
+<summary>想知道 FPTAS 的误差从哪里来</summary>
+<p>看价值最大的可行单件，价值叫 P。所有价值都为零时直接返回空集，否则取缩放步长 <code>K=δP/n</code>（0&lt;δ&lt;1）。每件价值除以 K 向下取整，得到小一点的整数价值。DP 改成问“凑到某个缩放总价值，最轻要多重”，最后在重量不超过 W 的状态里取最大缩放价值。</p>
+<p>每件向下取整最多丢不足 K 的真实价值，整个最优解少于 nK。DP 至少比原最优解的缩放结果好，拿回真实价值后有 <code>ALG≥OPT−nK≥(1−δ)OPT</code>，因为 P≤OPT。缩放每件价值至多 n/δ，总缩放价值至多 <code>n²/δ</code>，于是简单 DP 时间 <code>O(n³/δ)</code>。若卷子要求 <code>OPT/(1+ε)</code> 形式，令 <code>δ=ε/(1+ε)</code>。</p>
+</details>
+<details class="example">
+<summary>Topic 9.2 自测</summary>
+<p>点覆盖算法挑了 5 条两两不相交的边并返回它们的全部端点。由此能断定最优点覆盖最小多少、最大多少？集合覆盖里，某个最优集合有 4 个元素，它们合计被记账最多多少？</p>
+<p>答。最优点覆盖至少 5、至多 10。四元素集合的总账上界为 <code>H₄=1+1/2+1/3+1/4=25/12</code>。</p>
+</details>
+<h2 id="online">在线算法<a class="headerlink" href="#online" title="Permanent link">&para;</a></h2>
+<p>在线算法的输入是边来边给的。比如你今天必须决定租雪板还是买雪板，等不到整个冬天结束再选。分析时，给在线算法和“提前知道整个序列”的离线最优同一份输入。最小化成本时，对每一份输入算 <code>ALG/OPT</code>，取最坏情况，这叫<strong>竞争比</strong>。</p>
+<h3 id="ski-rental">租滑雪板，什么时候该买<a class="headerlink" href="#ski-rental" title="Permanent link">&para;</a></h3>
+<p>每次租 1 元，买一副要 B 元，假设 B 是正整数。总共滑 T 次。提前知道 T 的人会在全租和第一天就买之间取便宜的，所以付 <code>min(T,B)</code>。在线做法是先租 B−1 次，真到了第 B 次就买。</p>
+<ul>
+<li>停在第 B 次之前。在线和离线都只租，花 T 元。</li>
+<li>到了第 B 次或更晚。在线先租再买，付 <code>(B−1)+B=2B−1</code>，离线第一天买，只付 B。因此最坏比为 <code>2−1/B</code>。</li>
+</ul>
+<p>想证明这已经是最好的确定性阈值，假设你改成第 k 次买，输入就让你在买完那天结束。你付 <code>B+k−1</code>，离线付 <code>min(k,B)</code>。k&lt;B 时比值为 <code>1+(B−1)/k</code>，随着 k 增大下降。k≥B 时分母固定为 B，k 越大越贵。所以最低的最坏比出现在 k=B。在总次数无上界的模型里，永远租的比值也没有上界。</p>
+<h3 id="lost-cow">两头找牛，为什么翻倍走最多多花 9 倍<a class="headerlink" href="#lost-cow" title="Permanent link">&para;</a></h3>
+<p>牛在一条直线上，离起点至少 1，你不知道它在左边还是右边。先走右 1，没找到就回起点。再走左 2，没找到回来。接着右 4、左 8，以此类推。最后一次走到牛的位置就停。</p>
+<p>比如牛在左边 3 处。右 1、左 2、右 4 三次都找空，要来回走 <code>2×(1+2+4)=14</code>。下一次左走 3 就找到了，总路程 17。离线知道位置，只走 3。</p>
+<p>一般情况下，假设牛那一侧上一次探到了长度 <code>2^j</code>，牛刚好还在更远处，实际距离为 D&gt;<code>2^j</code>。再次走到这侧前，已经试过从 1 到 <code>2^(j+1)</code> 的所有轮次，所以总路程是 <code>2(1+2+…+2^(j+1))+D</code>。前面来回距离小于 <code>8×2^j&lt;8D</code>，再加最后 D，因此在线总路程小于 9D。头两轮直接找到的情形单独算，也在这个界内。所以算法是 9-竞争的。如果题目允许目标离起点任意近，须先处理距离下界这个前提。</p>
+<h3 id="secretary">秘书问题，应该先看多少个人<a class="headerlink" href="#secretary" title="Permanent link">&para;</a></h3>
+<p>n 个候选人随机排序，能力无并列。面试时只知道他和已经见过的人谁更好。拒绝的人没法叫回来，目标是选到全场第一。常见策略是先看 k 个全都放走，把这 k 个人的最高水平当门槛，之后遇到第一个超过门槛的人就选。</p>
+<p>假设全场第一正好在位置 i。i≤k 已经被放走。i&gt;k 时要想成功，前 i−1 个人里的最高水平，必须在前 k 个人里。否则门槛在 i 之前就被超过，算法已经选了别人。在随机顺序下，全场第一落在 i 的概率是 <code>1/n</code>，在这个条件下，前 i−1 人的最强者落在前 k 人的概率是 <code>k/(i−1)</code>。把 i 从 k+1 加到 n：</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>成功概率 = (k/n) × (1/k + 1/(k+1) + … + 1/(n−1))
+</code></pre></div>
+<p>n 较大时近似为 <code>(k/n) ln(n/k)</code>，取 k 约为 n/e，成功概率趋近 1/e。题目给很小的 n 时直接用上面的有限求和，再挑最好的 k。比如 n=5、k=2，概率是 <code>(2/5)(1/2+1/3+1/4)=13/30</code>。这里优化的是随机来人顺序下的获胜概率，跟前两题要算的最坏成本比是不同的指标。</p>
+<details class="example">
+<summary>在线算法自测</summary>
+<p>买雪板要 8 元，每次租 1 元。用确定性阈值策略，在哪里买，最坏要花多少倍？秘书问题若 n=4、k=1，求选中最优的概率。</p>
+<p>答。租前 7 次，第 8 次买，最坏比 <code>15/8</code>。秘书题为 <code>(1/4)(1+1/2+1/3)=11/24</code>。</p>
+</details>
+<h2 id="9-90">90 分钟模拟卷<a class="headerlink" href="#9-90" title="Permanent link">&para;</a></h2>
+<p>训练按 100 分计。递推题给边界和复杂度，图题写每轮选择，证明题写清交换或不变量。</p>
+<h3 id="1-18">题 1　动态规划与回溯（18 分）<a class="headerlink" href="#1-18" title="Permanent link">&para;</a></h3>
+<p>容量 6，三件 0–1 物品重量价值分别 (2,3)、(3,5)、(4,7)。写状态、转移、整张表并回溯一个最优解。另求 p=[4,5,2,6] 的三矩阵最优括号化和成本。</p>
+<h3 id="2-10">题 2　贪心（10 分）<a class="headerlink" href="#2-10" title="Permanent link">&para;</a></h3>
+<p>活动为 [0,4)、[1,3)、[3,5)、[4,6)、[5,7)。给一个最多活动选择及交换证明。四个字符频率 1、2、5、8，画 Huffman 合并并算总带权路径长度。</p>
+<h3 id="3-12">题 3　摊还与分治（12 分）<a class="headerlink" href="#3-12" title="Permanent link">&para;</a></h3>
+<p>从 0000 加到 1000，每次增 1。列八步实际翻位数和总和，写势能法的每步摊还界。一个分治做 3 个 n/2 的子问题，合并要 Θ(n)，求复杂度并简述怎么得出。</p>
+<h3 id="4-10">题 4　图遍历（10 分）<a class="headerlink" href="#4-10" title="Permanent link">&para;</a></h3>
+<p>有向边 <code>A↔B,B→C,C↔D,D→E</code>。写从 A 的 BFS 距离与一条到 E 的最短路径。给 SCC，说明原图有无拓扑序并对缩点图排一个拓扑序。</p>
+<h3 id="5-15">题 5　生成树和单源最短路（15 分）<a class="headerlink" href="#5-15" title="Permanent link">&para;</a></h3>
+<p>无向边 A–B=1、A–C=5、A–D=4、B–C=2、B–D=6、C–D=3。分别用 Kruskal 求 MST，用 Dijkstra 求 A 的最短路径树。说明两棵树哪条边不同。</p>
+<h3 id="6-10">题 6　全源最短路（10 分）<a class="headerlink" href="#6-10" title="Permanent link">&para;</a></h3>
+<p>有向边 A→B=2、B→C=−3、A→C=4、C→A=3。按 A、B、C 的次序跑 Floyd，给出最终表。用 Johnson 的做法给出一组超级源势能 h，求 B→C 重标权。</p>
+<h3 id="7-15">题 7　最大流与匹配（15 分）<a class="headerlink" href="#7-15" title="Permanent link">&para;</a></h3>
+<p>二分图 L₁ 可连 R₁、R₂，L₂ 只可连 R₁，L₃ 可连 R₂、R₃。写到最大流的构造。若最先增广得到 L₁–R₁，给出后续两次增广路和最终匹配，说明最大性的依据。</p>
+<h3 id="8-10">题 8　字符串匹配和归约（10 分）<a class="headerlink" href="#8-10" title="Permanent link">&para;</a></h3>
+<p>手算模式 <code>ABABA</code> 的 π，并找它在 <code>ABABABA</code> 中的全部出现（下标从 0 开始）。若要证明新判定问题 X 是 NP-complete，已知 3-SAT 是 NP-complete，写出证明必须包含的两个部分。</p>
+<details class="example">
+<summary>展开模拟卷详解</summary>
+<p><strong>1．</strong> F[i,c] 是前 i 件、重量至多 c 的最大价值。F[0,*]=0，重量够时在“不取”和“取完再查上一行剩余容量”之间取大。</p>
+<table>
+<thead>
+<tr>
+<th>i / c</th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+<th style="text-align: right;">4</th>
+<th style="text-align: right;">5</th>
+<th style="text-align: right;">6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+<p>F[3,6]=10 来自第 3 件加 F[2,2]=3。跳过第 2 件，取第 1 件，共价值 10。矩阵链 AB 的代价 40，BC 代价 60，(AB)C 花 40+4·2·6=88，A(BC) 花 60+4·5·6=180。背包时间 O(nW)、整表空间 O(nW)，矩阵链一般 O(n³)、O(n²)。</p>
+<p><strong>2．</strong> 选 [1,3)、[3,5)、[5,7)。取任一最优解的第一项换成最早结束的 [1,3)，后续活动开始时间仍不早于新的结束点，数量不变。对剩余活动递归应用同理。Huffman 合并 1+2=3，3+5=8，8+8=16，总代价 27。</p>
+<p><strong>3．</strong> 实际成本为 1、2、1、3、1、2、1、4，总和 15。取 1 位数为势能，每步将 t 个 1 变 0、把一个 0 变 1，摊还代价恒为 2，总摊还 16，期末势能 1，实际 15。分治每层总成本按 3/2 的比例增，最后一层有 <code>3^log₂n</code> 个叶子，故 Θ(n^log₂3)。</p>
+<p><strong>4．</strong> BFS 距离 (A,B,C,D,E)=(0,1,2,3,4)，路径 A→B→C→D→E。SCC 为 {A,B}、{C,D}、{E}。原图有环，无法拓扑排序。缩点后沿上述分量顺序。</p>
+<p><strong>5．</strong> Kruskal 先取 AB(1)、BC(2)、CD(3)，已经有 3 条边，总权 6。Dijkstra 从 A 先固定 B=1、松弛 C=3，之后固定 C=3，C→D 的路径长 6，大于已有直接到 D 的代价 4。距离 (0,1,3,4)，树边 AB、BC、AD。差别是 CD 与 AD。</p>
+<p><strong>6．</strong> 允许 A 后 C→B=5，允许 B 后 A→C=−1，允许 C 后 B→A=0。最终三行 (0,2,−1)、(0,0,−3)、(3,5,0)。超级源势为 (0,0,−3)，B→C 重标为 −3+0−(−3)=0。</p>
+<p><strong>7．</strong> s→各左、各可匹配左→右、各右→t 都设容量 1。第一条后可走 s→L₂→R₁→L₁→R₂→t，其中 R₁→L₁ 为残量反向边。最后走 s→L₃→R₃→t。匹配为 L₂–R₁、L₁–R₂、L₃–R₃，大小 3 已达到左侧点数上界。</p>
+<p><strong>8．</strong> π=[0,0,1,2,3]，报告位置 0、2。证明 X∈NP，给出证书与验证步骤。构造 3-SAT≤ₚX，证明变换多项式且原实例可满足当且仅当 X 的新实例回答是。</p>
+</details>
+<h2 id="new-topics-practice">新课件专项练习<a class="headerlink" href="#new-topics-practice" title="Permanent link">&para;</a></h2>
+<h3 id="practice-string">专项 1 手算字符串匹配<a class="headerlink" href="#practice-string" title="Permanent link">&para;</a></h3>
+<p>用 Rabin–Karp 在 <code>314159</code> 里找 <code>41</code>，取 d=10、q=13，列出各窗口的哈希和实际匹配位置。再写模式 <code>ABAB</code> 的 π，说明匹配完一整次后保留多长前缀。</p>
+<h3 id="practice-reduction">专项 2 把公式变成图<a class="headerlink" href="#practice-reduction" title="Permanent link">&para;</a></h3>
+<p>把 <code>(x∨y∨z)∧(¬x∨u∨v)∧(¬y∨¬u∨w)</code> 变成独立集实例。写出目标 k、跨子句的所有矛盾边，并给出这组实例的一份独立集证书。说明用它怎样读出满足赋值。</p>
+<h3 id="practice-approx">专项 3 近似保证和反例<a class="headerlink" href="#practice-approx" title="Permanent link">&para;</a></h3>
+<p>对全集 <code>{1,2,3,4,5,6}</code>，给 <code>{1,2,3,4}</code>、<code>{1,2,5}</code>、<code>{3,4,6}</code> 三个子集。按新增最多的贪心走一遍，和最优解比。写出课件中的调和数上界。再说明背包近似证明里，为什么可以拿分数背包的值当 0–1 最优值的上界。</p>
+<h3 id="practice-online">专项 4 在线决策<a class="headerlink" href="#practice-online" title="Permanent link">&para;</a></h3>
+<p>买雪板要 6 元，租一次 1 元。比较第 5 次买和第 6 次买两种策略各自的最坏竞争比。走失牛在右边距离 5 处，用课件的右 1、左 2、右 4、左 8……策略，要走多少距离？秘书问题 n=5、k=2 时求成功概率。</p>
+<details class="example">
+<summary>展开专项答案</summary>
+<p><strong>专项 1。</strong> 窗口依次是 31、14、41、15、59，模 13 的余数是 5、1、2、2、7。41 和 15 的哈希相同，验字符后只有下标 2 的 41 算匹配。ABAB 的 π 为 0、0、1、2，匹配成功后保留 2。</p>
+<p><strong>专项 2。</strong> 三个子句各画一个三角形，k=3。跨组矛盾边为 x–¬x、y–¬y、u–¬u。可选第一组 z、第二组 v、第三组 w，三者没有互斥边。令 z、v、w 都为真，其余随意，三个子句都真。</p>
+<p><strong>专项 3。</strong> 贪心先选四元素集合，剩下 5、6 得再选两个，共 3 个。最优只选后两个，结果比为 3/2。最大子集大小 d=4，保证为 <code>H₄=25/12</code>。分数背包允许完整放入 0–1 解中所有选中的物品，还可以按比例取物品，所以它的最优值至少等于 0–1 最优值。</p>
+<p><strong>专项 4。</strong> 第 5 次买，坏情况是当天结束，花 4+6=10，离线花 5，比值 2。第 6 次买花 5+6=11，离线花 6，比值 11/6。找牛先在右 1、左 2、右 4、左 8 四轮来回，之后向右走 5 找到，总路程 <code>2×(1+2+4+8)+5=35</code>。秘书问题为 <code>(2/5)(1/2+1/3+1/4)=13/30</code>。</p>
+</details>
+<h2 id="10">考前速查<a class="headerlink" href="#10" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>容易写错的地方</th>
+<th>交卷前复核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DP 取全局还是结尾</td>
+<td>LIS、最大子数组一般要对所有结尾取 max。LCS 取整表右下</td>
+</tr>
+<tr>
+<td>背包循环方向</td>
+<td>0–1 降序防止重复，完全背包升序允许复用</td>
+</tr>
+<tr>
+<td>贪心证明</td>
+<td>用交换保证仍可行且目标不劣，递归解决余下问题</td>
+</tr>
+<tr>
+<td>摊还和期望</td>
+<td>摊还套任意合法操作序列。写势能的初末条件</td>
+</tr>
+<tr>
+<td>图题建模</td>
+<td>有向还是无向、允许负边/负环、是否要求连全部点</td>
+</tr>
+<tr>
+<td>MST 与 Dijkstra</td>
+<td>一个最轻连接边，一个最小路径距离。答案对象不同</td>
+</tr>
+<tr>
+<td>Floyd、Johnson</td>
+<td>Floyd 的 k 放最外层，Johnson 变权时加 h(u) 减 h(v)，最后还原</td>
+</tr>
+<tr>
+<td>最大流</td>
+<td>增广路径写瓶颈与反向抵消，停止后给割的容量</td>
+</tr>
+<tr>
+<td>NP-hard</td>
+<td>箭头从已知难问题指向待证问题，双向保“是”</td>
+</tr>
+<tr>
+<td>Rabin–Karp、DFA、KMP</td>
+<td>哈希相同要验字符。DFA 状态是当前最长匹配长度，KMP 失配时用同一字符继续试</td>
+</tr>
+<tr>
+<td>近似比</td>
+<td>最小化用 ALG/OPT，最大化按课件约定用 OPT/ALG。找一个能证明的 OPT 上界或下界</td>
+</tr>
+<tr>
+<td>在线竞争比</td>
+<td>让在线和离线最优面对同一份输入。先写哪一类序列会迫使在线算法付出最多</td>
+</tr>
+</tbody>
+</table>
+<p><strong>课程资料。</strong> 本地 Topic 0–9.2、HW5、2023–2025 期中题和《Introduction to Algorithms》第 3 版。本次新增部分按 Topic 8 字符串匹配（第 9–39 页）、Topic 9.1 NP 完全性（第 3–22 页）、Topic 9.2 近似算法（PDF 第 7–32 页）和《在线算法》（第 2–19 页）整理。Topic 8 与 Topic 9 的文件使用 2026 命名，封面仍标着 2025。本文依据讲义正文中的 Topic 编号和内容编排。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../algorithms/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 算法基础">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                算法基础
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../networking/" class="md-footer__link md-footer__link--next" aria-label="下一页: 计算机网络">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                计算机网络
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 王子涵 · 用 Material for MkDocs 构建
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="../../javascripts/mermaid.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

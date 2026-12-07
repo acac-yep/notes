@@ -1,0 +1,2387 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="考试速通资料与论文精读笔记">
+      
+      
+        <meta name="author" content="王子涵">
+      
+      
+        <link rel="canonical" href="https://acac-yep.github.io/notes/exam/compiler-final/">
+      
+      
+        <link rel="prev" href="../compiler/">
+      
+      
+        <link rel="next" href="../../papers/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>编译原理期末复习 - 学习资料库</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="学习资料库" class="md-header__button md-logo" aria-label="学习资料库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            学习资料库
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              编译原理期末复习
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/acac-yep/notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acac-yep/notes
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  考试速通
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../papers/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  论文笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../about/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  关于
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="学习资料库" class="md-nav__button md-logo" aria-label="学习资料库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.5c-1.35-.85-3.8-1.5-5.5-1.5-1.65 0-3.35.3-4.75 1.05-.1.05-.15.05-.25.05-.25 0-.5-.25-.5-.5V6c.6-.45 1.25-.75 2-1 1.11-.35 2.33-.5 3.5-.5 1.95 0 4.05.4 5.5 1.5 1.45-1.1 3.55-1.5 5.5-1.5 1.17 0 2.39.15 3.5.5.75.25 1.4.55 2 1v14.6c0 .25-.25.5-.5.5-.1 0-.15 0-.25-.05-1.4-.75-3.1-1.05-4.75-1.05-1.7 0-4.15.65-5.5 1.5M12 8v11.5c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5V7c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5m1 3.5c1.11-.68 2.6-1 4.5-1 .91 0 1.76.09 2.5.28V9.23c-.87-.15-1.71-.23-2.5-.23q-2.655 0-4.5.84zm4.5.17c-1.71 0-3.21.26-4.5.79v1.69c1.11-.65 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24v-1.5c-.87-.16-1.71-.23-2.5-.23m2.5 2.9c-.87-.16-1.71-.24-2.5-.24-1.83 0-3.33.27-4.5.8v1.69c1.11-.66 2.6-.99 4.5-.99 1.04 0 1.88.08 2.5.24z"/></svg>
+
+    </a>
+    学习资料库
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/acac-yep/notes" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acac-yep/notes
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    考试速通
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    考试速通
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cs336/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CS336 语言模型
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法基础期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../networking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机网络
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../networking-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    计算机网络期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compiler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编译原理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编译原理期末复习
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    编译原理期末复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 词法、文法与分析表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 词法、文法与分析表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dfa-ll1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算正规式、DFA 与 LL(1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算 LR 项目与分析栈
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 语法制导翻译与类型
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 语法制导翻译与类型">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先决定信息从哪里来
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类型表达式、等价与合一
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-risc-v" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 运行时存储、活动记录与 RISC-V
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 运行时存储、活动记录与 RISC-V">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        画栈题的顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静态链、动态链、对齐
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 中间代码、数组地址与短路回填
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 中间代码、数组地址与短路回填">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数组必须分清元素下标和字节偏移
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        通用短路翻译与回填
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 基本块、支配与自然循环
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 数据流方程与优化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 数据流方程与优化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        完整示例，沿用上一节流图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        优化题要交代合法条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-ssa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 代码生成、SSA 与综合概念
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 90 分钟模拟卷
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. 90 分钟模拟卷">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-ll-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 1 自动机与 LL 表（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 2 语义规则和类型（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 3 活动记录（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 4 三地址代码（20 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 5 流图与数据流（25 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 6 优化合法性（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 考前速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../papers/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    论文笔记
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    论文笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../papers/recsys/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    推荐系统
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    推荐系统
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2602.10226-self-evolving-youtube/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2602.10226-self-evolving-youtube
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2602.12612-self-evolverec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2602.12612-self-evolverec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.26859-agentx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.26859-agentx
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.27243-nova/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.27243-nova
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2606.28368-evorec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2606.28368-evorec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2607.29241-recharness/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2607.29241-recharness
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2608.27287-astar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2608.27287-astar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2609.10922-auto-recsys/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2609.10922-auto-recsys
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../papers/recsys/2609.30001-agentx-model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2609.30001-agentx-model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    关于
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 词法、文法与分析表
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 词法、文法与分析表">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dfa-ll1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算正规式、DFA 与 LL(1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手算 LR 项目与分析栈
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 语法制导翻译与类型
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 语法制导翻译与类型">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        先决定信息从哪里来
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类型表达式、等价与合一
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-risc-v" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 运行时存储、活动记录与 RISC-V
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 运行时存储、活动记录与 RISC-V">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        画栈题的顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        静态链、动态链、对齐
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 中间代码、数组地址与短路回填
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 中间代码、数组地址与短路回填">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数组必须分清元素下标和字节偏移
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        通用短路翻译与回填
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 基本块、支配与自然循环
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 数据流方程与优化
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 数据流方程与优化">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        完整示例，沿用上一节流图
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        优化题要交代合法条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-ssa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 代码生成、SSA 与综合概念
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-90" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 90 分钟模拟卷
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. 90 分钟模拟卷">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-ll-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 1 自动机与 LL 表（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 2 语义规则和类型（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 3 活动记录（15 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 4 三地址代码（20 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 5 流图与数据流（25 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        题 6 优化合法性（10 分）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. 考前速查
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">编译原理期末复习<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<p>这门课研究怎样把源程序变成行为等价的机器指令。从零开始，可以把整门课看成一条加工线。先认出程序写了什么，再补出类型和存储位置，然后把结构拆成简单操作，最后在保持行为的前提下优化、生成指令。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>字符 → token → 语法树 → 带属性的树、符号表 → 三地址代码
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>                                                ↓
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>                              目标汇编 ← 数据流分析 ← 基本块与流图
+</code></pre></div>
+<p><strong>复习范围。</strong> 本学期 HW5–HW9 对应语法制导翻译、RISC-V 运行时、短路与三地址码、流图与优化、代码生成。旧期末材料也出现了词法与 LL/LR、类型合一、递归栈和到达定值，所以讲义从前端做最小回顾，再重点练期中后内容。考试范围、时长和可携带材料以本学期正式通知为准。目录里的模拟卷是自设规格。</p>
+<table>
+<thead>
+<tr>
+<th>可用时间</th>
+<th>做什么</th>
+<th>过关标准</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1–2 小时</td>
+<td>前端与语法制导</td>
+<td>能填 FIRST/FOLLOW，能给属性画依赖顺序</td>
+</tr>
+<tr>
+<td>第 3–4 小时</td>
+<td>类型、活动记录、RISC-V</td>
+<td>能算字段偏移，画两层递归调用的栈帧</td>
+</tr>
+<tr>
+<td>第 5–6 小时</td>
+<td>数组地址、短路回填</td>
+<td>能手写 TAC 并逐条解释跳转</td>
+</tr>
+<tr>
+<td>第 7–8 小时</td>
+<td>流图、数据流、汇编</td>
+<td>能找自然循环，手算一张 IN/OUT 表</td>
+</tr>
+<tr>
+<td>再留 90 分钟</td>
+<td>遮住答案做模拟卷</td>
+<td>输入和边界一改，仍能重做整条计算链</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1">1. 词法、文法与分析表<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<p><strong>从字符到 token。</strong> <code>sum=12+3</code> 可以被识别为 <code>id(sum), '=', num(12), '+', num(3)</code>。正规式描述一个 token 可以长什么样，自动机扫字符并回答“当前前缀是否可接受”。最长匹配选能识别的最长前缀，同长度冲突时按题目规定优先级选规则。DFA 的接受状态表示<strong>读完当前前缀</strong>时可以停。</p>
+<p><strong>从 token 到结构。</strong> 终结符是实际输入的 token，非终结符表示一个语法成分，例如 <code>E</code> 表达式。产生式右侧可以出现空串 <code>ε</code>。开始符号生成的同一个串若有两棵不同的分析树，文法有二义性。用不同层次的非终结符处理优先级，用递归方向或语义动作处理结合性。</p>
+<h3 id="dfa-ll1">手算正规式、DFA 与 LL(1)<a class="headerlink" href="#dfa-ll1" title="Permanent link">&para;</a></h3>
+<p>二进制串中有偶数个 <code>1</code>，允许空串。维护“目前 1 的个数是偶数还是奇数”。状态 E 初始且接受，O 不接受。遇 <code>0</code> 保持，遇 <code>1</code> 切换。E 与 O 可用空后缀区分，因此两状态已最小。对应正规式可以写 <code>0*(10*10*)*</code>。一般题若从正规式出发，先按并、连接、闭包构造 ε-NFA，再按“move 后求 ε-闭包”构造 DFA 的可达子集，最后从接受与非接受两组开始细分，直到同组状态在每个输入下都进同一组。</p>
+<p>给文法 <code>S → a S b | ε</code>，生成的是 <code>aⁿbⁿ</code>。</p>
+<ul>
+<li>FIRST(S) = {a, ε}。读到 a 可展开第一条，空串对应第二条。</li>
+<li>FOLLOW(S) = {b, $}。右部的 S 后紧跟 b。开始符号还可在输入结束处出现。</li>
+<li>预测表填 <code>M[S,a]=S→aSb</code>，<code>M[S,b]=M[S,$]=S→ε</code>。其余格报错。分析 <code>aabb$</code> 时先选两次 <code>aSb</code>，看到第一个 b 时选 ε，然后匹配两个 b 和结束符。</li>
+</ul>
+<p>产生式 <code>A→α</code> 对 FIRST(α) 中的终结符填表。如果 α 可空，再对 FOLLOW(A) 填表。求 FIRST 扫右侧时，只有当前符号可空才能继续看下一个。消直接左递归用 <code>A→βA'</code>、<code>A'→αA'|ε</code>，其中旧规则 <code>A→Aα|β</code>。提左公因子把 <code>aβ|aγ</code> 改成 <code>aT</code>，再令 <code>T→β|γ</code>。两种改写完成后仍要做冲突检查。</p>
+<h3 id="lr">手算 LR 项目与分析栈<a class="headerlink" href="#lr" title="Permanent link">&para;</a></h3>
+<p>以 <code>S'→S</code>、<code>S→aS|b</code> 为例。点表示右部已经识别到哪里。CLOSURE 遇点后非终结符，把它每个产生式的点放在最左加入。GOTO 在指定符号上移动点，再取闭包。</p>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>项目</th>
+<th>边</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I0</td>
+<td>S'→·S，S→·aS，S→·b</td>
+<td>S→I1，a→I2，b→I3</td>
+</tr>
+<tr>
+<td>I1</td>
+<td>S'→S·</td>
+<td>输入结束时 accept</td>
+</tr>
+<tr>
+<td>I2</td>
+<td>S→a·S，S→·aS，S→·b</td>
+<td>S→I4，a→I2，b→I3</td>
+</tr>
+<tr>
+<td>I3</td>
+<td>S→b·</td>
+<td>归约 S→b</td>
+</tr>
+<tr>
+<td>I4</td>
+<td>S→aS·</td>
+<td>归约 S→aS</td>
+</tr>
+</tbody>
+</table>
+<p>输入 <code>aab$</code>，状态栈走 <code>0 → 0,2 → 0,2,2 → 0,2,2,3</code>。按 <code>S→b</code> 弹 1 个状态，用新栈顶 2 查 GOTO(S)=4。接着两次按 <code>S→aS</code> 各弹 2 个状态，先回到栈顶 2 再进 4，最后回到栈顶 0 再进 1，见 <code>$</code> 接受。移进消耗输入，归约保留当前向前看符号。归约 ε 弹出 0 个右部符号。</p>
+<p>LR(0) 的完成项在终结符各列填归约（增广产生式单独接受）。SLR 只在左部 FOLLOW 中填。LR(1) 完成项只在本项携带的向前看符号上填，在闭包 <code>[A→α·Bβ,a]</code> 中给 B 的新项目用 FIRST(βa)。LALR 合并相同 LR(0) 核的状态并合并 lookahead，合并后重新检查冲突。</p>
+<h2 id="2">2. 语法制导翻译与类型<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<h3 id="_2">先决定信息从哪里来<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<p>一条产生式描述结构，配套的语义规则描述怎样计算信息。属性是树节点上的数据，例如 <code>num.val</code>、<code>E.type</code>、<code>E.place</code>。箭头从<strong>被读取的属性</strong>指向<strong>由它计算出的属性</strong>，拓扑顺序就是可执行顺序。综合属性通常由子向父传递，继承属性把上下文传给子节点。属性文法里的依赖环意味着这棵树上无法按依赖次序计算。</p>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>试卷上怎么判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S 属性定义</td>
+<td>所有待计算属性都是综合的。LR 归约时可从语义栈读右部值并计算左部</td>
+</tr>
+<tr>
+<td>L 属性定义</td>
+<td>对 <code>A→X₁…Xₙ</code>，为 <code>Xᵢ</code> 计算继承属性时可以读 A 的继承属性和 <code>Xᵢ</code> 左侧符号的属性。若规则允许使用 <code>Xᵢ</code> 自身属性，还要保证本地依赖无环</td>
+</tr>
+<tr>
+<td>语法制导定义 SDD</td>
+<td>关注属性与依赖关系</td>
+</tr>
+<tr>
+<td>翻译方案 SDT</td>
+<td>在产生式右侧放动作，动作位置就是执行时机</td>
+</tr>
+</tbody>
+</table>
+<p><strong>例题 1，数字串如何求值。</strong> <code>N→N₁ d</code> 配 <code>N.val=10*N₁.val+d.lexval</code>，<code>N→d</code> 配 <code>N.val=d.lexval</code>。读 <code>407</code>，三次归约得 4、40、407。若同时要求输出后缀表达式，<code>E→E₁ + T</code> 可用 <code>E.post=E₁.post || T.post || " +"</code>。输入 <code>2+3*4</code> 在乘法层先产生 <code>3 4 *</code>，再输出 <code>2 3 4 * +</code>。</p>
+<p><strong>例题 2，让声明的类型向右传。</strong> 对 <code>Decl→Ty L ;</code>，动作为 <code>Ty { L.in=Ty.type } L ;</code>。对 <code>L→id R</code>，在读完 id 时执行 <code>enter(id,L.in)</code>，在进入 R 之前令 <code>R.in=L.in</code>。对 <code>R→, id R₁</code> 同样登记并向右传，<code>R→ε</code> 结束。输入 <code>int x,y;</code> 时先得到 int，再登记 x、y。若把 <code>L.in</code> 的赋值移到 L 之后，登记 x 时还读不到类型。</p>
+<h3 id="_3">类型表达式、等价与合一<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<p>用构造子把声明变成树，例如 <code>ptr(int)</code>、<code>array(20,int)</code>、<code>(int × real) → bool</code>。C 声明 <code>int (*p)[20]</code> 从 p 向外读，是指向 20 个 int 的数组的指针，写为 <code>ptr(array(20,int))</code>。而 <code>int *a[20]</code> 是 20 个 int 指针组成的数组。名等价按题目规定比较声明来源或名字，结构等价递归对比构造子和子类型。遇到递归类型比较时，记录已比较的类型对，避免重复展开。</p>
+<p>做合一题时先比较最外层构造子。同构造子拆成子约束，类型变量可用具体类型替换并同步代入其余约束。不同常量类型、不同构造子直接失败。若变量出现在自身拟替换的类型内部，在有限类型树模型下必须拒绝。</p>
+<ul>
+<li><code>ptr(α) × β</code> 与 <code>ptr(int) × array(3,α)</code> 的最一般合一代换是 <code>α↦int, β↦array(3,int)</code>。</li>
+<li><code>α = ptr(α)</code> 无有限合一解。对 <code>int+real</code> 是否合法以及得到什么结果，按题给的类型转换规则。在允许整型加宽的规则下，可插入 <code>intToReal</code> 后做实数加法。</li>
+</ul>
+<h2 id="3-risc-v">3. 运行时存储、活动记录与 RISC-V<a class="headerlink" href="#3-risc-v" title="Permanent link">&para;</a></h2>
+<p><strong>同一段代码可以对应多个活动记录。</strong> 一个函数每被调用一次，就有一份此次调用的参数、局部变量、保存的寄存器和返回信息。递归时这些记录同时存在。全局或静态对象通常存活于程序运行期，普通局部对象随记录分配和释放，动态分配对象的生命周期按语言与运行时管理。</p>
+<h3 id="_4">画栈题的顺序<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<ol>
+<li>把题给的寄存器和字段标宽度。RV32 的 <code>lw/sw</code> 分别读取和写入 4 字节，<code>lb/sb</code> 操作 1 字节，<code>lbu</code> 零扩展读取字节。</li>
+<li>先写执行前的 <code>sp=S</code>，逐条更新数值。用固定锚点 <code>s0</code> 或当前 <code>sp</code> 算每个字段的实际地址，再画高低地址。</li>
+<li><code>ra</code> 接返回地址。非叶函数若要在下一次调用后还保有自己的返回地址，需要保存它。入参和常见返回值从 <code>a0</code> 开始，<code>t*</code> 与 <code>a*</code> 属调用者保存，<code>s*</code> 属被调用者保存。</li>
+</ol>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># RV32 例：f(x) 调用 h(x)，再把原来的 x 加到 h 的返回值</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nf">addi</span><span class="w"> </span><span class="no">sp</span><span class="p">,</span><span class="w"> </span><span class="no">sp</span><span class="p">,</span><span class="w"> </span><span class="mi">-16</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nf">sw</span><span class="w">   </span><span class="no">ra</span><span class="p">,</span><span class="w"> </span><span class="mi">12</span><span class="p">(</span><span class="no">sp</span><span class="p">)</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="nf">sw</span><span class="w">   </span><span class="no">s0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">(</span><span class="no">sp</span><span class="p">)</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nf">addi</span><span class="w"> </span><span class="no">s0</span><span class="p">,</span><span class="w"> </span><span class="no">sp</span><span class="p">,</span><span class="w"> </span><span class="mi">16</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="nf">sw</span><span class="w">   </span><span class="no">a0</span><span class="p">,</span><span class="w"> </span><span class="mi">-12</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="nf">call</span><span class="w"> </span><span class="no">h</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="nf">lw</span><span class="w">   </span><span class="no">t0</span><span class="p">,</span><span class="w"> </span><span class="mi">-12</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="nf">add</span><span class="w">  </span><span class="no">a0</span><span class="p">,</span><span class="w"> </span><span class="no">a0</span><span class="p">,</span><span class="w"> </span><span class="no">t0</span>
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="nf">lw</span><span class="w">   </span><span class="no">s0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">(</span><span class="no">sp</span><span class="p">)</span>
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="nf">lw</span><span class="w">   </span><span class="no">ra</span><span class="p">,</span><span class="w"> </span><span class="mi">12</span><span class="p">(</span><span class="no">sp</span><span class="p">)</span>
+<a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="nf">addi</span><span class="w"> </span><span class="no">sp</span><span class="p">,</span><span class="w"> </span><span class="no">sp</span><span class="p">,</span><span class="w"> </span><span class="mi">16</span>
+<a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="nf">ret</span>
+</code></pre></div>
+<p>此时 <code>s0=S</code>，旧 s0 在 <code>S−8</code>，ra 在 <code>S−4</code>，x 在 <code>S−12</code>，低地址端剩 4 字节。本函数返回前 <code>sp</code> 回到 S。若 h 也开栈帧，它自己的栈从当前 <code>sp=S−16</code> 继续向低地址增长。题目给 x86-64 或指定不同 ABI 时，按题面寄存器和布局重画。</p>
+<h3 id="_5">静态链、动态链、对齐<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>动态链根据<strong>实际调用者</strong>追踪，适合恢复调用栈。静态链根据<strong>定义的词法外层</strong>追踪，可定位非局部变量。外层 P 中定义同层函数 Q、R，执行 <code>P→Q→R</code> 时，R 的动态链指向 Q，静态链指向 P。R 若访问 P 的局部 x，沿静态链走一步，再加 x 在 P 帧中的偏移。</li>
+<li>布局题每个字段的起始偏移向上取整到该字段的对齐倍数，结构体尾部也对齐。假设 int 4B、对齐 4B，char 1B。结构 <code>{char c; int x; char d;}</code> 的偏移为 0、4、8，大小为 12B。若改成 union，三者从偏移 0 开始，大小 4B。</li>
+<li>小端计算要把低地址字节当数值低位。四个字节按地址递增为 <code>32 30 32 36</code>（十六进制），<code>lw</code> 的位模式为 <code>0x36323032</code>。这四字节单独用字符看是 <code>2026</code>。</li>
+<li>按值传递复制传入的值。即使复制的值是指针，也可以通过指针写入所指对象。若改变形参指针本身，调用者的指针变量仍保有原值。闭包让自由变量的环境在创建该闭包的函数返回之后还能被捕获使用。</li>
+</ul>
+<h2 id="4">4. 中间代码、数组地址与短路回填<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<p>三地址代码（TAC）把复杂表达式拆成 <code>t = x op y</code> 等小操作。典型形式有普通赋值、条件转移、无条件转移、索引读写、<code>param</code>、<code>call</code>、<code>return</code>。写完后沿实际分支跑一组输入，是检查倒置条件和漏标号最快的办法。</p>
+<h3 id="_6">数组必须分清元素下标和字节偏移<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p>按行优先的二维数组，每行 C 个元素，元素宽 w，行、列下界为 L₁、L₂。元素的字节偏移是 <code>((i−L₁)*C+(j−L₂))*w</code>。C 中 <code>int A[4][5]</code> 的行跨距为 <code>5*4=20B</code>（假设 int 4B）。<code>A[2][3]</code> 距 A 首地址 <code>(2*5+3)*4=52B</code>。按列优先时换成先数整列，每列跨 R 个元素。</p>
+<p>例如 <code>A[i][j] = A[i-1][j]+1</code> 可写成</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>t1 = i * 20
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>t2 = j * 4
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>t3 = t1 + t2
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>t4 = t3 - 20
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>t5 = A[t4]
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>t6 = t5 + 1
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>A[t3] = t6
+</code></pre></div>
+<p>这里明确 <code>A[t]</code> 的 t 为字节偏移。如果题目把 IR 的 <code>A[t]</code> 定义为元素下标，就删掉宽度乘数，行跨距用 5。翻译 HW7 的 LCS 双循环时，按行同理处理 <code>arr[33][33]</code>，整行是 132 B，并同时为外层、内层分别留测试、步进和出口标号。</p>
+<h3 id="_7">通用短路翻译与回填<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<p>关系式用 <code>if a&lt;b goto _</code> 和 <code>goto _</code> 预留真、假出口。truelist / falselist 记录<strong>需填目标的指令号</strong>。标记 <code>M.instr=nextinstr</code> 记录右操作数第一条指令。backpatch 改跳转目标，merge 合并两张待填表。</p>
+<table>
+<thead>
+<tr>
+<th>表达式</th>
+<th>当场回填</th>
+<th>合成后真、假出口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>B1 &amp;&amp; B2</code></td>
+<td>B1 真表填 B2 入口</td>
+<td>真 B2.true，假 merge(B1.false,B2.false)</td>
+</tr>
+<tr>
+<td><code>B1 \|\| B2</code></td>
+<td>B1 假表填 B2 入口</td>
+<td>真 merge(B1.true,B2.true)，假 B2.false</td>
+</tr>
+<tr>
+<td><code>!B1</code></td>
+<td>交换两张表</td>
+<td>真 B1.false，假 B1.true</td>
+</tr>
+</tbody>
+</table>
+<p>例题 <code>if (a&lt;b || c&lt;d &amp;&amp; !(e&lt;f)) x=1; else x=2;</code>。先生成 100–105，叶子的出口分别是 <code>(100,101),(102,103),(104,105)</code>。对 ! 交换为 <code>(105,104)</code>。&amp;&amp; 令 102 指向 104，留下真 {105}、假 {103,104}。|| 令 101 指向 102，留下真 {100,105}、假 {103,104}。最后填两支入口 106、108。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>100 if a &lt; b goto 106
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>101 goto 102
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>102 if c &lt; d goto 104
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>103 goto 108
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>104 if e &lt; f goto 108
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>105 goto 106
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>106 x = 1
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>107 goto 109
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>108 x = 2
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>109 ...
+</code></pre></div>
+<p>若题目要求每个关系式只对应一条跳转，把一边布局为自然落空。例如把 106 的真分支布局在最后一个测试之后，可以写成 <code>if a&lt;b goto TRUE; if c&gt;=d goto FALSE; if e&lt;f goto FALSE; TRUE: …</code>。否定有副作用的表达式也要保留求值次序。上例所有变量只读。浮点比较含 NaN 时，使用题意中对原谓词取逻辑补的条件。</p>
+<p><strong>控制结构。</strong> <code>while</code> 的真出口进循环体，假出口进下一句，循环体尾回测试。连续语句 <code>S1; S2</code> 把 S1 的 nextlist 填到 S2 开始。if–else 的 then 尾需要跨过 else。C 的 <code>for(init;test;step)</code> 中，continue 去 step，break 去循环出口。</p>
+<h2 id="5">5. 基本块、支配与自然循环<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<p>基本块是连续执行的一段代码，进入只能从块首进入，控制转移发生在块尾。入口指令、跳转目标、跳转的下一条是 leader。每个 leader 一直收至下一个 leader 前。条件跳转同时画 taken 和 fall-through 边，除非 IR 已明确给双目标。无条件跳转只画目标边，return 连结束节点或无后继。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>1  x = 0              B1
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>2  i = 0
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>3  if i &gt;= n goto 7   B2
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>4  x = x + i          B3
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>5  i = i + 1
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>6  goto 3
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>7  return x           B4
+</code></pre></div>
+<p>leader 为 1、3、4、7。图为 <code>B1→B2; B2→B3,B4; B3→B2</code>。若从入口到 b 的每条路径都经过 a，则 a 支配 b。入口支配自己，其他可达节点先初始化为全集，重复计算 <code>Dom(b)={b} ∪ ⋂ Dom(p)</code>，p 为 b 的前驱。</p>
+<table>
+<thead>
+<tr>
+<th>节点</th>
+<th>前驱</th>
+<th>稳定 Dom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>无</td>
+<td>{B1}</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>B1, B3</td>
+<td>{B1,B2}</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>B2</td>
+<td>{B1,B2,B3}</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>B2</td>
+<td>{B1,B2,B4}</td>
+</tr>
+</tbody>
+</table>
+<p>对每条边 <code>u→v</code>，若 v 支配 u，则它是基于支配定义的回边。这里只有 <code>B3→B2</code>。找它的自然循环时先把 B2 放集合，再从 B3 逆着前驱搜索，遇 B2 截止，得到 <code>{B2,B3}</code>。DFS 边指向祖先这一性质本身不足以判定支配。另一个从入口直接绕进循环体的路径会破坏支配关系。</p>
+<h2 id="6">6. 数据流方程与优化<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<p>定值是给变量写入值的一条指令，同一变量可以有多个定值编号。活跃性问“当前值是否可能在被覆盖前读到”。可用表达式问“以前是否在每条路径上都算过，并且变量没被改动”。先写<strong>方向、合流集合运算、入口或出口边界</strong>，再填 GEN/KILL。</p>
+<table>
+<thead>
+<tr>
+<th>分析</th>
+<th>方向与合流</th>
+<th>传递</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>到达定值</td>
+<td>前向，入口收前驱 OUT 的并</td>
+<td>OUT = GEN ∪ (IN − KILL)</td>
+</tr>
+<tr>
+<td>活跃变量</td>
+<td>后向，出口收后继 IN 的并</td>
+<td>IN = USE ∪ (OUT − DEF)</td>
+</tr>
+<tr>
+<td>可用表达式</td>
+<td>前向，入口收前驱 OUT 的交</td>
+<td>OUT = GEN ∪ (IN − KILL)</td>
+</tr>
+</tbody>
+</table>
+<p>无外部初始定值时，到达定值从空集开始迭代。普通无隐含活跃值的函数出口从空集算活跃性。可用表达式入口 IN = ∅，非入口的 OUT 用全集初始化再往下收敛。USE 只收集本块内<strong>在该变量首次定义之前</strong>的使用。若在块内算过 <code>a+b</code> 之后又写 a，块尾该表达式不可用。对 <code>a=a+b</code>，右部用旧 a，结果写回后旧表达式也不可用。</p>
+<h3 id="_8">完整示例，沿用上一节流图<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<p>设行 1、2、4、5 分别是 d1、d2、d3、d4。n 为函数参数，表中到达定值只编号程序显式赋值，活跃性计 n。</p>
+<table>
+<thead>
+<tr>
+<th>块</th>
+<th>GEN</th>
+<th>KILL</th>
+<th>稳定 IN</th>
+<th>稳定 OUT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B1</td>
+<td>d1,d2</td>
+<td>d3,d4</td>
+<td>∅</td>
+<td>d1,d2</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>∅</td>
+<td>∅</td>
+<td>d1,d2,d3,d4</td>
+<td>d1,d2,d3,d4</td>
+</tr>
+<tr>
+<td>B3</td>
+<td>d3,d4</td>
+<td>d1,d2</td>
+<td>d1,d2,d3,d4</td>
+<td>d3,d4</td>
+</tr>
+<tr>
+<td>B4</td>
+<td>∅</td>
+<td>∅</td>
+<td>d1,d2,d3,d4</td>
+<td>d1,d2,d3,d4</td>
+</tr>
+</tbody>
+</table>
+<p>第一轮 B2 从 B1 得到 d1、d2。B3 杀死 d1、d2，产生 d3、d4。第二轮 B2 从回边收到 d3、d4，出口 B4 也随之更新。零次迭代时 x 来自 d1，循环至少执行一次才可能来自 d3，这正是“可能到达”的并集语义。</p>
+<p>B4 的活跃 IN 是 {x}，OUT 为空。B2 的 USE 为 {i,n}，B3 的 USE、DEF 同为 {x,i}。反复代入后，B2 与 B3 的 IN、OUT 均为 {x,i,n}。B1 出口也是 {x,i,n}，入口为 {n}，x、i 由行 1、2 定义后才有用。</p>
+<p><strong>可用表达式的交运算例。</strong> 入口 E 分成 L、R，汇合到 J。只跟踪 <code>a+b</code>，L 执行 <code>t=a+b; a=1</code>，R 执行 <code>u=a+b</code>。E 的 OUT 为空，L 的计算被后续对 a 的定义注销，OUT 为空。R 的 OUT 为 <code>{a+b}</code>，J 的 IN 是两者的交，仍为空。如果删去 L 的 <code>a=1</code>，J 的 IN 才包含 <code>a+b</code>。此时两条路上分别有 t 和 u，想消除 J 的重复计算，还要在两条前驱边准备同一个结果位置，或用 SSA φ 合并，不能在 J 任取一个只在单侧定义的临时变量。</p>
+<h3 id="_9">优化题要交代合法条件<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>公共子表达式。</strong> 已有 <code>t=a+b</code>，之后 a、b 均未改动，且运算行为允许时，可把再次计算换成 t。若有指针写入、调用或数组写入，要先判断是否可能改到读过的存储。</li>
+<li><strong>复写传播与死代码。</strong> <code>u=v; y=u+1</code> 若两句间 v、u 都没重定义，可改成 <code>y=v+1</code>。此后若 u 的赋值结果不活跃且指令无副作用，才可删除该定义。调用、volatile 访问、可能触发异常的操作按题意保守处理。</li>
+<li><strong>循环不变外提。</strong> 若每次计算 <code>4*n</code> 的操作数相同，且外提不会提前执行原本不应发生的异常或可观察操作，可放到唯一的预头。零次迭代是必查边界。</li>
+<li><strong>强度削弱与归纳变量。</strong> 若 i 从 0 起每次加 1，<code>4*i</code> 可改成初值 0、每轮加 4 的新变量。每条能回到测试的路径都必须按原步进语义更新。删原 i 需确认退出后是否读 i，并验证替换后的退出条件。</li>
+</ul>
+<p>例如 <code>for (i=0;i&lt;n;i++) A[i]=b*c+i*4;</code>，假设常量元素宽 4，数组访问不改 b、c，算术按题意无溢出副作用。循环前算 <code>p=b*c</code>、<code>k=0</code>。循环体 <code>A[k]=p+k</code>，随后 <code>k=k+4</code>、<code>i=i+1</code>，这里 A 的索引是字节偏移。若某次路径绕过 <code>i++</code>，新 k 的步进也须相应处理。</p>
+<h2 id="7-ssa">7. 代码生成、SSA 与综合概念<a class="headerlink" href="#7-ssa" title="Permanent link">&para;</a></h2>
+<p><strong>从 TAC 到汇编。</strong> 每次确定源操作数在哪里、结果放哪里、将来哪个值还要用。寄存器描述记录寄存器装着哪些值，地址描述记录变量当前值在哪些寄存器或内存槽。块内从后向前扫得下次引用与活跃性。腾寄存器之前，若当前值活跃且别处没有副本，先 store 落栈或写回。块尾仍活跃的值也要满足所用的跨块约定。</p>
+<p>例题 <code>t = a-b; u = a-c; x = t+u</code>。假设 RV32，a、b、c、x 均是 4 字节且题给基址 s0，偏移依次 −4、−8、−12、−16。t、u 在块外均不活跃。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nf">lw</span><span class="w">   </span><span class="no">t0</span><span class="p">,</span><span class="w"> </span><span class="mi">-4</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span><span class="w">   </span><span class="c1"># a，下一句还需要</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nf">lw</span><span class="w">   </span><span class="no">t1</span><span class="p">,</span><span class="w"> </span><span class="mi">-8</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nf">sub</span><span class="w">  </span><span class="no">t1</span><span class="p">,</span><span class="w"> </span><span class="no">t0</span><span class="p">,</span><span class="w"> </span><span class="no">t1</span><span class="w">   </span><span class="c1"># t</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nf">lw</span><span class="w">   </span><span class="no">t2</span><span class="p">,</span><span class="w"> </span><span class="mi">-12</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="nf">sub</span><span class="w">  </span><span class="no">t2</span><span class="p">,</span><span class="w"> </span><span class="no">t0</span><span class="p">,</span><span class="w"> </span><span class="no">t2</span><span class="w">   </span><span class="c1"># u</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="nf">add</span><span class="w">  </span><span class="no">t1</span><span class="p">,</span><span class="w"> </span><span class="no">t1</span><span class="p">,</span><span class="w"> </span><span class="no">t2</span>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="nf">sw</span><span class="w">   </span><span class="no">t1</span><span class="p">,</span><span class="w"> </span><span class="mi">-16</span><span class="p">(</span><span class="no">s0</span><span class="p">)</span><span class="w">  </span><span class="c1"># x</span>
+</code></pre></div>
+<p><strong>DAG 局部优化。</strong> 一次赋值把变量名挂到表示新值的节点，旧值节点可能仍被其他计算依赖。比如 <code>a=b+c; d=b+c; b=0; e=b+c</code>，前两句共用 <code>旧b+c</code>，最后一句使用新 b，应造新节点。若优化数组或指针读写，别名与内存写入会影响可重用性。</p>
+<p><strong>SSA。</strong> 每个 SSA 名字只有一处定义。若再汇合两条分别写 x 的分支，写 <code>x3=φ(x1 from B1,x2 from B2)</code>，用进入块时的前驱决定取值。循环头的 φ 常从初始化边和回边分别取初值与更新值。该表示有助于追踪使用对应定义，落到普通机器代码时可用与前驱边关联的复制实现。实验题可从“局部对象在内存、虚拟寄存器是 SSA 值、分支基本块需要终结指令”三点回忆。</p>
+<p><strong>综合概念。</strong> 指令选择要满足目标机器操作数限制，寄存器分配决定有限寄存器装哪些值，调度在保持 RAW、WAR、WAW 和控制等依赖下调整次序。链接解决跨目标文件符号与重定位，装载建立执行时的映射。面向对象的虚方法通常经对象关联的方法表分派，函数值可由代码地址和捕获环境组成。垃圾收集题先画根及可达对象图，引用计数需要额外处理环，追踪式回收从根标记可达对象。当前作业重点仍是前面能手算的翻译、栈和数据流。</p>
+<h2 id="8-90">8. 90 分钟模拟卷<a class="headerlink" href="#8-90" title="Permanent link">&para;</a></h2>
+<p>按 100 分训练。每个小题先把依据和中间步骤写在纸上，做完再展开详解。</p>
+<h3 id="1-ll-15">题 1　自动机与 LL 表（15 分）<a class="headerlink" href="#1-ll-15" title="Permanent link">&para;</a></h3>
+<p>对字母表 <code>{0,1}</code>，给出识别“含奇数个 1”的最小 DFA 和对应正规式。另给文法 <code>S→aSb|ε</code>，写 FIRST/FOLLOW 和预测表中的非空格，说明 <code>abb</code> 拒绝在哪一步。</p>
+<h3 id="2-15">题 2　语义规则和类型（15 分）<a class="headerlink" href="#2-15" title="Permanent link">&para;</a></h3>
+<p>写出把非空二进制数字串转换成十进制数值的两个 S 属性规则，跟踪 <code>1011</code>。对 <code>ptr(α)→β</code> 和 <code>ptr(int)→array(2,α)</code> 求合一。写出 <code>int (*q)[8]</code> 的类型表达式。</p>
+<h3 id="3-15">题 3　活动记录（15 分）<a class="headerlink" href="#3-15" title="Permanent link">&para;</a></h3>
+<p>RV32 函数执行 <code>addi sp,sp,-32; sw ra,28(sp); sw s0,24(sp); addi s0,sp,32; sw a0,-12(s0)</code>，设入口 <code>sp=0x8000</code>。求新 sp、ra 槽、旧 s0 槽、a0 槽地址，写对应恢复序列。外层 P 定义同层 Q、R，调用链 P→Q→R。写 R 的静态链及动态链所指。</p>
+<h3 id="4-20">题 4　三地址代码（20 分）<a class="headerlink" href="#4-20" title="Permanent link">&para;</a></h3>
+<p>假设按行优先，每个元素 4 字节，<code>A[8][10]</code>。为 <code>if (i&lt;8 &amp;&amp; (j&lt;0 || j&gt;=10)) A[i][0] = 1;</code> 生成 TAC。按双跳转法，从 100 编号，列出回填过程，再写每个关系式只用一条条件跳转的方法。题中 i 均非负。</p>
+<h3 id="5-25">题 5　流图与数据流（25 分）<a class="headerlink" href="#5-25" title="Permanent link">&para;</a></h3>
+<p>给出下列代码的基本块、边、各块支配集、回边和自然循环。编号 1、2、4、5 的赋值分别为 d1、d2、d3、d4，再计算到达定值的稳定 IN/OUT。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>1  s = 1
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>2  j = 0
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>3  if j &gt;= m goto 7
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>4  s = s * 2
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>5  j = j + 1
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>6  goto 3
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>7  return s
+</code></pre></div>
+<h3 id="6-10">题 6　优化合法性（10 分）<a class="headerlink" href="#6-10" title="Permanent link">&para;</a></h3>
+<p>在 <code>for (i=0;i&lt;n;i++) { t=20/d; A[i]=t+4*i; }</code> 中，d 在循环内保持不变，可能为 0，除零会触发异常，n 可能为 0。说明能否直接把除法提到循环前，并给出保留语义的优化思路。给循环引入变量 <code>k</code>，写清 k 初值和更新位置。</p>
+<details class="example">
+<summary>展开模拟卷详解</summary>
+<p><strong>1．</strong> E 为初始且不接受，O 接受，0 自环，1 在 E、O 之间切换。两状态空后缀可区分。正规式 <code>0*10*(10*10*)*</code>。FIRST(S)={a,ε}，FOLLOW(S)={b,$}。a 列填 <code>aSb</code>，b 和 $ 列填 ε。<code>abb</code> 先匹配 a，在首个 b 处展开 ε，匹配这个 b 后栈只剩 $，输入还剩 b，拒绝。</p>
+<p><strong>2．</strong> <code>N→N₁ b</code> 时 <code>N.val=2*N₁.val+b.lexval</code>，<code>N→b</code> 时 <code>N.val=b.lexval</code>。各前缀值 1、2、5、11。合一 <code>α↦int, β↦array(2,int)</code>。q 类型是 <code>ptr(array(8,int))</code>。</p>
+<p><strong>3．</strong> 新 sp = <code>0x7fe0</code>，s0 = <code>0x8000</code>。ra 槽 <code>0x7ffc</code>，旧 s0 槽 <code>0x7ff8</code>，a0 槽 <code>0x7ff4</code>。收尾可用 <code>lw s0,24(sp); lw ra,28(sp); addi sp,sp,32; ret</code>。R 静态链指 P，动态链指 Q。</p>
+<p><strong>4．</strong> 100–105 按 <code>i&lt;8,j&lt;0,j&gt;=10</code> 每个条件两条指令。先把 103 填成 104（OR 左假右做），再把 100 填成 102（AND 左真右做）。真表 {102,104} 填 106，假表 {101,105} 填 108。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>100 if i &lt; 8 goto 102
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>101 goto 108
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>102 if j &lt; 0 goto 106
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>103 goto 104
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>104 if j &gt;= 10 goto 106
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>105 goto 108
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a>106 t = i * 40
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>107 A[t] = 1
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a>108 ...
+</code></pre></div>
+<p>单跳转可布局为 <code>if i&gt;=8 goto END; if j&lt;0 goto WRITE; if j&lt;10 goto END; WRITE: t=i*40; A[t]=1; END: ...</code>。第三条过不了 <code>j&lt;10</code> 时落入 WRITE。i 从 0 开始，40 是一行字节数。</p>
+<p><strong>5．</strong> B1=[1,2]，B2=[3]，B3=[4,5,6]，B4=[7]。边为 <code>B1→B2, B2→B3, B2→B4, B3→B2</code>，支配集依次为 {B1}、{B1,B2}、{B1,B2,B3}、{B1,B2,B4}。回边 B3→B2，循环 {B2,B3}。B1 的 IN/OUT 为 ∅/{d1,d2}，B2 为全集/全集，B3 为全集/{d3,d4}，B4 为全集/全集。B2 第一轮只收 d1、d2，之后才收回边的 d3、d4。</p>
+<p><strong>6．</strong> n=0 时原循环完全不执行，直接外提可能额外触发除零。可保留入口测试，通过 <code>n&gt;0</code> 的边再预计算一次除法。k 从 0 开始，每次做完原迭代，在 i 步进的位置更新 <code>k+=4</code>，在计算 <code>t+4*i</code> 的位置用当前 k。算术及可能异常的行为仍按题给语言规则检查。</p>
+</details>
+<h2 id="9">9. 考前速查<a class="headerlink" href="#9" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>看见题目</th>
+<th>第一笔写什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DFA / LL / LR</td>
+<td>写接受条件、空串或结束符约定。LL 算 FIRST(右部) 与 FOLLOW(左部)，LR 增广并给项目点</td>
+</tr>
+<tr>
+<td>属性</td>
+<td>标每个属性由谁提供，画从依赖到结果的箭头</td>
+</tr>
+<tr>
+<td>活动记录</td>
+<td>设入口栈指针 S，先算新 sp，再按汇编偏移定位</td>
+</tr>
+<tr>
+<td>数组</td>
+<td>行宽、元素宽、上下界，明确 IR 索引单位</td>
+</tr>
+<tr>
+<td>短路</td>
+<td>先写优先级分组，&amp;&amp; 填左真，OR 填左假，NOT 换表</td>
+</tr>
+<tr>
+<td>流图</td>
+<td>leader、落空边、Dom 交集、回边看目标是否支配源</td>
+</tr>
+<tr>
+<td>数据流</td>
+<td>前后向、并交、边界、GEN/KILL、迭代至稳定</td>
+</tr>
+<tr>
+<td>优化</td>
+<td>写出替换前提，检查副作用、别名、零次迭代、退出活跃值</td>
+</tr>
+</tbody>
+</table>
+<p><strong>来源定位。</strong> 2026 本地课件 <code>lec2–lec6</code>（词法和语法）、<code>lec7</code>（语法制导）、<code>lec8</code> 与 HW6（运行时）、<code>lec9_1/lec9_2</code> 与 HW7（中间代码）、<code>lec10_1/lec10_2</code> 与 HW8（优化）、<code>lec11/lec12</code> 和 HW9（代码生成、类型相关回顾）。历史题型来自 <code>Final_review-new.pdf</code> 第 42–89 页、<code>编译原理历年真题.pdf</code> 与 <code>2022autumn_final.pdf</code> 的回忆记录。练习中的样例和完整答案按本讲义规则推导。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../compiler/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 编译原理">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                编译原理
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../papers/" class="md-footer__link md-footer__link--next" aria-label="下一页: 论文笔记">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                论文笔记
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 王子涵 · 用 Material for MkDocs 构建
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="../../javascripts/mermaid.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>
